@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "61ee60a9181a882f7878c160",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "published": "2026-11-28T20:45:00+00:00",
+      "topic": "Models & research",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+    },
+    {
+      "id": "c4b167f7f806b55c9bd1c606",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "published": "2026-11-28T17:46:47+00:00",
+      "topic": "AI overview",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+    },
+    {
+      "id": "86dc88a31c8f86eeefb956f0",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch",
+      "published": "2026-11-28T14:00:00+00:00",
+      "topic": "Models & research",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+    },
+    {
       "id": "1d140bb3b26b0663e87bbf53",
       "title": "Android’s DIY widgets are a bit of vibe-coding fun",
       "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
@@ -2672,51 +2699,24 @@
       "published": "2026-11-03T21:43:08+00:00",
       "topic": "Business",
       "summary": "Cybersecurity-focused Ballistic Ventures is seeking to raise $360 million for a new flagship fund and another $130 million for a separate investment vehicle."
-    },
-    {
-      "id": "8fdb108aaca7ce7da2d4ca27",
-      "title": "Those Jeff Bezos hair transplant photos are very fake",
-      "url": "https://www.theverge.com/tech/1025745/fake-jeff-bezos-hair-replacement-photos-debunk",
-      "source": "The Verge",
-      "published": "2026-11-03T21:01:07+00:00",
-      "topic": "AI overview",
-      "summary": "Amazon founder Jeff Bezos and actor Jason Statham have a distinctive feature in common: They're both famously bald, and that definitely hasn't changed in the last few days. However, there are\nsome images\nof the two men\ncirculating around X\n,\nThreads\n, and\nBluesky\nin which they both have substantially more hair than their usual shaved look, which in Bezos'…"
-    },
-    {
-      "id": "ec51e351ec2747a241f3b173",
-      "title": "Apple starts giving Siri AI access to third-party apps",
-      "url": "https://www.theverge.com/tech/1025694/apple-siri-ai-third-party-apps",
-      "source": "The Verge",
-      "published": "2026-11-03T20:16:17+00:00",
-      "topic": "Products & tools",
-      "summary": "Apple will now let Siri AI perform actions across third-party apps. As part of the iOS 27.3 update rolling out on Tuesday, Apple\nannounced developers\ncan now integrate Siri AI's new features in \"all apps,\" allowing the voice assistant to draw on a user's personal context, process natural language prompts, and use on-screen awareness to complete requests."
-    },
-    {
-      "id": "05d1a3678a8eb50272245f0c",
-      "title": "AI inference startup Fal doubles its valuation to $16B as demand surges",
-      "url": "https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/",
-      "source": "TechCrunch",
-      "published": "2026-11-03T19:34:43+00:00",
-      "topic": "Business",
-      "summary": "The five-year-old startup raised a $1.3 billion round led by Bessemer."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-11-28T11:26:15.159080+00:00",
+      "checked": "2026-11-28T22:02:28.075840+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-11-28T11:26:15.159080+00:00",
+      "checked": "2026-11-28T22:02:28.075840+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-11-28T11:26:15.159080+00:00",
+      "checked": "2026-11-28T22:02:28.075840+00:00",
       "error": null
     }
   ],
-  "updated": "2026-11-28T11:26:15.159080+00:00"
+  "updated": "2026-11-28T22:02:28.075840+00:00"
 }
