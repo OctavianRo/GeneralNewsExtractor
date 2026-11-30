@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "112d25bcea387f34c2a0cd51",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch",
+      "published": "2026-11-29T21:29:31+00:00",
+      "topic": "AI overview",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+    },
+    {
       "id": "61ee60a9181a882f7878c160",
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-03T22:41:03+00:00",
       "topic": "Models & research",
       "summary": "Called FlashProve, the system would let anyone check that an AI response really came from the model it claims to be from."
-    },
-    {
-      "id": "14409ffa4e7706ac4f457c5b",
-      "title": "Ted Schlein’s Ballistic Ventures seeks $490M for new funds amid AI-driven cybersecurity boom",
-      "url": "https://techcrunch.com/2026/11/03/ted-schleins-ballistic-ventures-seeks-490m-for-new-funds-amid-ai-driven-cybersecurity-boom/",
-      "source": "TechCrunch",
-      "published": "2026-11-03T21:43:08+00:00",
-      "topic": "Business",
-      "summary": "Cybersecurity-focused Ballistic Ventures is seeking to raise $360 million for a new flagship fund and another $130 million for a separate investment vehicle."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-11-29T16:02:14.554462+00:00",
+      "checked": "2026-11-30T01:09:16.924413+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-11-29T16:02:14.554462+00:00",
+      "checked": "2026-11-30T01:09:16.924413+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-11-29T16:02:14.554462+00:00",
+      "checked": "2026-11-30T01:09:16.924413+00:00",
       "error": null
     }
   ],
-  "updated": "2026-11-29T16:02:14.554462+00:00"
+  "updated": "2026-11-30T01:09:16.924413+00:00"
 }
