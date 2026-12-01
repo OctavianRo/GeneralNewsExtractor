@@ -1,6 +1,114 @@
 {
   "articles": [
     {
+      "id": "d8378069e669a72063b3cd8d",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T21:17:40+00:00",
+      "topic": "Policy & safety",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
+    },
+    {
+      "id": "0036f12a16a40866f160e9a9",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T20:09:28+00:00",
+      "topic": "Models & research",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
+    },
+    {
+      "id": "b9f0248a9b5b3b26acdeb981",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "source": "MIT Technology Review",
+      "published": "2026-11-30T18:19:07+00:00",
+      "topic": "Models & research",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\nsign up here\n."
+    },
+    {
+      "id": "b991b765853a170dcca2c431",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T17:00:00+00:00",
+      "topic": "AI overview",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
+    },
+    {
+      "id": "60eb46be189f059d61324407",
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T16:44:41+00:00",
+      "topic": "Policy & safety",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
+    },
+    {
+      "id": "09d28c9c71b398643c189c24",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "source": "MIT Technology Review",
+      "published": "2026-11-30T16:40:30+00:00",
+      "topic": "Models & research",
+      "summary": "MIT Technology Review\nExplains:\nLet our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here\n."
+    },
+    {
+      "id": "03f5a2031dd52d2c1d875378",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T15:59:45+00:00",
+      "topic": "Models & research",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
+    },
+    {
+      "id": "8c4623b15ddfa23aa2699b83",
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T15:45:19+00:00",
+      "topic": "Hardware",
+      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer."
+    },
+    {
+      "id": "fa8f94516a7e5965c471a6c4",
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T15:05:53+00:00",
+      "topic": "Policy & safety",
+      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets."
+    },
+    {
+      "id": "5b43472e4ef28bd1dec53186",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T14:23:06+00:00",
+      "topic": "Business",
+      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts."
+    },
+    {
+      "id": "6855631a00d3def1ffe722a5",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T13:47:50+00:00",
+      "topic": "Products & tools",
+      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools."
+    },
+    {
+      "id": "c97f1e77f5d35fce033c1c88",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "source": "MIT Technology Review",
+      "published": "2026-11-30T13:00:00+00:00",
+      "topic": "AI overview",
+      "summary": "Follow a robot through Greater Zurich, and its journey begins in a lab. For example, at the University of Zurich, Davide Scaramuzza’s Robotics and Perception Group\nbuilt Swift, an AI drone that beat world-champion human pilots\n."
+    },
+    {
       "id": "1e1c1c1b691a0f0db596d04c",
       "title": "AI learns from us. How can we learn from AI?",
       "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
@@ -61,7 +169,7 @@
       "source": "TechCrunch",
       "published": "2026-11-26T20:03:54+00:00",
       "topic": "Hardware",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
+      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia as the U.S. tightens its push to keep AI chips out of China."
     },
     {
       "id": "b81da0547893b26212f11b72",
@@ -2591,132 +2699,24 @@
       "published": "2026-11-04T19:29:52+00:00",
       "topic": "Policy & safety",
       "summary": "DuckDuckGo is courting schools frustrated by Google's AI restrictions, pointing educators to its search engine and options to disable AI features."
-    },
-    {
-      "id": "988e33cedf7304f8cc6daa3b",
-      "title": "Texas was the new epicenter of the AI data center buildout. That might be kaput.",
-      "url": "https://www.technologyreview.com/2026/11/04/1148043/texas-was-the-new-epicenter-of-the-ai-data-center-buildout-that-might-be-kaput/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-04T18:50:55+00:00",
-      "topic": "Hardware",
-      "summary": "Texas is the\nfastest-growing\ndata center market in the US and ground zero for Big Tech’s largest AI buildouts. But the blue wave that swept the Lone Star State may jeopardize that position."
-    },
-    {
-      "id": "efff75d2c4af86e8eeaeba7a",
-      "title": "Building on open source AI? Hugging Face’s policy chief on the costs, risks, and trade-offs",
-      "url": "https://techcrunch.com/podcast/building-on-open-source-ai-hugging-faces-policy-chief-on-the-costs-risks-and-trade-offs/",
-      "source": "TechCrunch",
-      "published": "2026-11-04T18:44:57+00:00",
-      "topic": "Policy & safety",
-      "summary": "Open source models are becoming more mainstream as enterprises, governments and startups alike rely on the promise of lower costs, more control, and more flexibility. But as increasingly capable models become more freely available, how do companies capture value?"
-    },
-    {
-      "id": "56101ee27feec7039fe1c7d0",
-      "title": "Nothing teases a screen-free AI device ahead of launch next month",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1026586/nothing-screen-free-ai-device-carl-pei",
-      "source": "The Verge",
-      "published": "2026-11-04T18:26:07+00:00",
-      "topic": "AI overview",
-      "summary": "Nothing CEO Carl Pei said in\na post on X\nthat the company's launching its first AI device in December. That's just a little over a year after Pei announced\nplans for \"AI-native\" devices\nand an AI operating system."
-    },
-    {
-      "id": "7e4f7adddfbaac34bb48f63c",
-      "title": "ChatGPT will now make you animated GIFs",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1026474/openai-chatgpt-animated-gifs-images-2-6",
-      "source": "The Verge",
-      "published": "2026-11-04T18:00:00+00:00",
-      "topic": "Products & tools",
-      "summary": "ChatGPT can now create GIFs using a prompt or a photo uploaded to the AI chatbot. The update, which is rolling out alongside OpenAI's new Images 2.6 model, allows you to adjust the GIF's animation speed, edit individual frames, and share it with others."
-    },
-    {
-      "id": "ef0e90236814fadb34d74199",
-      "title": "I tried Apple’s Siri Recaps. They’re surprisingly useful — and a little unsettling",
-      "url": "https://techcrunch.com/2026/11/04/i-tried-apples-siri-recaps-theyre-surprisingly-useful-and-a-little-unsettling/",
-      "source": "TechCrunch",
-      "published": "2026-11-04T16:51:35+00:00",
-      "topic": "AI overview",
-      "summary": "Apple's AI-powered Siri Recaps won me over in just one day, despite my privacy reservations. But there's still room for improvement."
-    },
-    {
-      "id": "dca8692856b1500998d1c374",
-      "title": "Google faces backlash for plan that would turn off Search for schools that restrict AI",
-      "url": "https://techcrunch.com/2026/11/04/google-faces-backlash-for-plan-that-would-turn-off-search-for-schools-that-restrict-ai/",
-      "source": "TechCrunch",
-      "published": "2026-11-04T16:17:22+00:00",
-      "topic": "AI overview",
-      "summary": "Politicians on the left, like NYC mayor Zohran Mamdani and former FTC chair Lina Khan, accused Google of acting as an unregulated monopoly."
-    },
-    {
-      "id": "eef47e2f46ab6ae8ee70ecf5",
-      "title": "Uber only fulfilled 4 rides from AI agents last quarter",
-      "url": "https://www.theverge.com/transportation/1026306/uber-ai-agents-q3-earnings-disintermediation",
-      "source": "The Verge",
-      "published": "2026-11-04T15:58:45+00:00",
-      "topic": "Products & tools",
-      "summary": "AI agents won't be stealing Uber's lunch any time soon. Only four rides were arranged by third-party AI agents during the third quarter of 2026, Uber executives disclosed during an earnings call this morning."
-    },
-    {
-      "id": "2322faed842dfa6f3d15f3b2",
-      "title": "Sam Altman addresses RAM comments: People should ‘put as much as they want in their computers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1026292/sam-altman-ram-shortage-pcs-comments",
-      "source": "The Verge",
-      "published": "2026-11-04T14:46:01+00:00",
-      "topic": "AI overview",
-      "summary": "OpenAI CEO Sam Altman spent\nelection night\ndefending his position on PC RAM purchases. He changed his name on X to \"Ram Altman\" in response to another user's comment,\nsaying\n, \"i actually do want the world to have tons of memory and people to put as much as they want in their computers, and it is fucking annoying that this was taken out of context."
-    },
-    {
-      "id": "6c941b016a2f37ccdc4efb76",
-      "title": "Securing the agentic enterprise with data lineage",
-      "url": "https://www.technologyreview.com/2026/11/04/1147596/securing-the-agentic-enterprise-with-data-lineage/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-04T13:00:00+00:00",
-      "topic": "Products & tools",
-      "summary": "A sales representative asks an AI agent for customer pricing, and the agent pulls data from multiple sources: restricted pricing systems, internal communications, and archived quotes. The output looks accurate to the agent, so a second agent uses the data to draft the proposal for the sales rep."
-    },
-    {
-      "id": "9a66a9476221031c0ee3e3c0",
-      "title": "Google hasn’t figured out how to make AI pay like its search engine",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1024862/google-search-ai-overviews-alphabet-earnings-q3",
-      "source": "The Verge",
-      "published": "2026-11-04T12:00:00+00:00",
-      "topic": "Business",
-      "summary": "Search queries are growing at their fastest rate in five years, Google parent Alphabet said in its\nearnings\nreport last week. However, Google's Search revenue growth slowed to 12 percent year over year in the third quarter, down from roughly 17 percent in the previous quarter."
-    },
-    {
-      "id": "92c50f67a507db6c8047a1ec",
-      "title": "The biggest modding site in PC gaming is taking a stance on AI",
-      "url": "https://www.theverge.com/games/1026085/nexus-mods-ai-disclosures",
-      "source": "The Verge",
-      "published": "2026-11-04T00:42:10+00:00",
-      "topic": "AI overview",
-      "summary": "The PC gaming mods repository Nexus Mods is making disclosures about AI mandatory for uploads of new mods, meaning that mod authors will have to declare \"whether AI has been used in their work,\" the site\nannounced today\nas part of a big post about AI-generated content on the platform."
-    },
-    {
-      "id": "9d97c8271a19f07f210804b1",
-      "title": "Please stop asking me when the AI bubble will pop",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1025826/ai-bubble-pimco-apollo-bonds",
-      "source": "The Verge",
-      "published": "2026-11-03T23:37:45+00:00",
-      "topic": "Business",
-      "summary": "What I can tell you is that I read with interest a story in\nBloomberg\nthis morning: \"\nWall Street CEOs, Big Money Managers Divided Over AI Risks\n.\" The story itself is a roundup of stuff said at the 2026 Global Financial Leaders' Investment Summit in Hong Kong. Here's what caught my attentio …"
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-11-30T13:02:02.669354+00:00",
+      "checked": "2026-12-01T05:34:09.486716+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-11-30T13:02:02.669354+00:00",
-      "error": null
+      "checked": "2026-12-01T05:34:09.486716+00:00",
+      "error": "<urlopen error _ssl.c:1018: The handshake operation timed out>"
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-11-30T13:02:02.669354+00:00",
+      "checked": "2026-12-01T05:34:09.486716+00:00",
       "error": null
     }
   ],
-  "updated": "2026-11-30T13:02:02.669354+00:00"
+  "updated": "2026-12-01T05:34:09.486716+00:00"
 }
