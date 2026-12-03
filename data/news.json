@@ -1,6 +1,123 @@
 {
   "articles": [
     {
+      "id": "98225834297b63c08789bc9b",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "source": "TechCrunch",
+      "published": "2026-12-03T02:10:36+00:00",
+      "topic": "AI overview",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
+    },
+    {
+      "id": "92c8a776335a37becf0ccd45",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "source": "TechCrunch",
+      "published": "2026-12-02T20:46:53+00:00",
+      "topic": "Policy & safety",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
+    },
+    {
+      "id": "d2fdc11d0eb5e02527fe616b",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source": "TechCrunch",
+      "published": "2026-12-02T19:29:16+00:00",
+      "topic": "Products & tools",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
+    },
+    {
+      "id": "d7a4a1e1febff055c3406f02",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "source": "The Verge",
+      "published": "2026-12-02T19:01:43+00:00",
+      "topic": "Models & research",
+      "summary": "Google is\nlaunching Gemini 4 Live\n, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen and alert users when something changes."
+    },
+    {
+      "id": "11c889721f6161ad869039cf",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "source": "TechCrunch",
+      "published": "2026-12-02T17:02:00+00:00",
+      "topic": "Products & tools",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
+    },
+    {
+      "id": "cc755601990bba4c706c640f",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "source": "TechCrunch",
+      "published": "2026-12-02T16:00:00+00:00",
+      "topic": "AI overview",
+      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
+    },
+    {
+      "id": "8f76750868ed567a29485f9b",
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "source": "The Verge",
+      "published": "2026-12-02T16:00:00+00:00",
+      "topic": "Policy & safety",
+      "summary": "Creators will be notified if Instagram detects and restricts unlabeled AI content. | Image: Meta\nMeta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled."
+    },
+    {
+      "id": "b2e297b851d6969d2b018c9b",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "TechCrunch",
+      "published": "2026-12-02T14:35:00+00:00",
+      "topic": "Products & tools",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
+    },
+    {
+      "id": "056fa1be8b007179adb80b90",
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "source": "The Verge",
+      "published": "2026-12-02T14:30:00+00:00",
+      "topic": "Products & tools",
+      "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today,\nthe company announced\n. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users."
+    },
+    {
+      "id": "48e73841b742e24868596ea2",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "TechCrunch",
+      "published": "2026-12-02T14:00:00+00:00",
+      "topic": "Models & research",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
+    },
+    {
+      "id": "eb890834b9db8071e77c42b3",
+      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "source": "TechCrunch",
+      "published": "2026-12-02T13:01:50+00:00",
+      "topic": "AI overview",
+      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
+    },
+    {
+      "id": "155d82526fe9c0d3458940f1",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "source": "TechCrunch",
+      "published": "2026-12-02T13:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research."
+    },
+    {
+      "id": "731707b9a398e77ef103b873",
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "source": "The Verge",
+      "published": "2026-12-02T12:27:57+00:00",
+      "topic": "AI overview",
+      "summary": "Favorites builds on the\nPreferred Sources feature\nGoogle launched last year, which lets you choose the outlets you want to see featured the most in Search's Top Stories. Google says Preferred Sources usage has increased sevenfold this year, and that people are twice as likely to click through to their ch …"
+    },
+    {
       "id": "0f0a03a9cc046df39c599081",
       "title": "You can now use Claude by talking to your Apple Watch",
       "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
@@ -2582,141 +2699,24 @@
       "published": "2026-11-06T18:00:00+00:00",
       "topic": "Hardware",
       "summary": "Democrats’ historic victories in this week’s U.S. midterm elections could also transform the tech industry."
-    },
-    {
-      "id": "b7e06d2c4d9dada9404502b4",
-      "title": "After the midterms, is the AI industry in for a rough two years?",
-      "url": "https://techcrunch.com/video/after-the-midterms-is-the-ai-industry-in-for-a-rough-two-years/",
-      "source": "TechCrunch",
-      "published": "2026-11-06T17:23:52+00:00",
-      "topic": "Hardware",
-      "summary": "Democrats’ historic victories in this week’s U.S. midterm elections could also transform the tech industry."
-    },
-    {
-      "id": "84e924c4ab2b73c17e2de193",
-      "title": "AI is the new dating dealbreaker",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1028609/ai-dating-feelings-doomers-singularity",
-      "source": "The Verge",
-      "published": "2026-11-06T17:00:00+00:00",
-      "topic": "Products & tools",
-      "summary": "When Irene moved to San Francisco last year, she started using dating apps as a way to meet new people, get to know her new city, and connect with others who care about the things she does. After the 25-year-old analyst downloaded Hinge and started swiping, she noticed a trend."
-    },
-    {
-      "id": "f659f2b84ee7c4315b2e2b9f",
-      "title": "Big Tech lost big in the 2026 election",
-      "url": "https://www.theverge.com/podcast/1028731/2026-midterms-tech-ai-vergecast",
-      "source": "The Verge",
-      "published": "2026-11-06T16:38:02+00:00",
-      "topic": "Policy & safety",
-      "summary": "On\nthis episode of\nThe Vergecast\n, Nilay and David discuss what the 2026 midterms mean for the tech industry going forward. They dig into\nthe self-quarantining echo chamber that is X\n, the\ncongressional energy\nlikely to be pointed at tech CEOs and AI regulation, and whether anything is actually likely to get done in the next two years."
-    },
-    {
-      "id": "291e476bb8671d5a13bf82bd",
-      "title": "Ramp data shows AI spending stalling just as Anthropic nears its IPO",
-      "url": "https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo/",
-      "source": "TechCrunch",
-      "published": "2026-11-06T15:54:47+00:00",
-      "topic": "AI overview",
-      "summary": "AI usage keeps climbing, but spending has stalled. Price cuts and smarter cost controls among the biggest spenders could challenge investor assumptions about AI hypergrowth."
-    },
-    {
-      "id": "1ca94b52e709b2f5558660d7",
-      "title": "I watched a humanoid robot clean my apartment. It felt like a taste of the future.",
-      "url": "https://www.technologyreview.com/2026/11/06/1148090/i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a-taste-of-the-future/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-06T10:00:00+00:00",
-      "topic": "Models & research",
-      "summary": "I’m not the sort of person who typically pays for a house cleaner. I’m too frugal, and I kind of enjoy putting on a podcast and going to town on my tub with a Magic Eraser."
-    },
-    {
-      "id": "c822924fc1f280c7bb5c4ca2",
-      "title": "Palo Alto Networks in talks to buy AI agent security startup Clutch for $500M",
-      "url": "https://techcrunch.com/2026/11/05/palo-alto-networks-in-talks-to-buy-ai-agent-security-startup-clutch-for-500m/",
-      "source": "TechCrunch",
-      "published": "2026-11-06T06:28:32+00:00",
-      "topic": "Products & tools",
-      "summary": "Clutch, backed by Lightspeed and SignalFire, was last valued at $85 million, according to a source."
-    },
-    {
-      "id": "ad929875c5a71925cbcee255",
-      "title": "OpenAI is stepping back from NDAs for data center projects",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1028454/openai-data-center-nda",
-      "source": "The Verge",
-      "published": "2026-11-06T00:37:56+00:00",
-      "topic": "Hardware",
-      "summary": "Many data center projects have come under scrutiny for relying on NDAs to\nhide discussions\nbetween developers and local officials. However, OpenAI says it is now allowing \"only narrow protections covering legitimate security information, trade secrets, or proprietary or competitively sensitive information.\" In October, Amazon announced\nit would\nno longer u …"
-    },
-    {
-      "id": "8b33f1382f19de19bb661cbe",
-      "title": "Airbnb is working on an AI travel agent",
-      "url": "https://www.theverge.com/tech/1028412/airbnb-ai-travel-agent-q3-2026-earnings",
-      "source": "The Verge",
-      "published": "2026-11-06T00:06:12+00:00",
-      "topic": "Products & tools",
-      "summary": "Airbnb plans to roll out an AI agent in the first half of 2027 that will help users plan and book travel, the company said in its Q3 2026 earnings shareholder letter\nreleased today\n."
-    },
-    {
-      "id": "17b57e4655701f14b981722c",
-      "title": "Airbnb says it’s launching an AI travel agent in the first half of 2027",
-      "url": "https://techcrunch.com/2026/11/05/airbnb-says-its-launching-an-ai-travel-agent-in-the-first-half-of-2027/",
-      "source": "TechCrunch",
-      "published": "2026-11-05T22:40:55+00:00",
-      "topic": "Products & tools",
-      "summary": "Airbnb says its upcoming AI agent will help travelers plan trips, compare options, manage bookings, and get assistance throughout their stay."
-    },
-    {
-      "id": "2165b65a40c289be1bb36318",
-      "title": "Perplexity launches its own take on AI agents for work",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
-      "source": "The Verge",
-      "published": "2026-11-05T22:26:50+00:00",
-      "topic": "Products & tools",
-      "summary": "Perplexity is taking on OpenAI and Anthropic with its own work-focused AI agents. The startup's new always-on \"Teammates\" can take on multiple roles within a workspace, while pulling existing projects, skills, and memory from the Perplexity tools you already use."
-    },
-    {
-      "id": "ce33817e4026d3a9fdfa52a7",
-      "title": "Meta says US users can now video chat with their Muse AI avatar",
-      "url": "https://techcrunch.com/2026/11/05/meta-says-us-users-can-now-video-chat-with-their-muse-ai-avatar/",
-      "source": "TechCrunch",
-      "published": "2026-11-05T19:48:28+00:00",
-      "topic": "Products & tools",
-      "summary": "Meta's AI agent can now take calls as a customizable animated avatar, ahead of the launch of a Tamagotchi-like wearable designed to bring Muse to life."
-    },
-    {
-      "id": "7d05777f3cb4ebe2dae708ac",
-      "title": "Meta warns that election backlash against data centers could make AI expansion harder",
-      "url": "https://techcrunch.com/2026/11/05/metas-warns-that-election-backlash-against-data-centers-could-make-ai-expansion-harder/",
-      "source": "TechCrunch",
-      "published": "2026-11-05T19:12:39+00:00",
-      "topic": "Hardware",
-      "summary": "Meta warns that growing political opposition to data centers could threaten future AI investments, as communities push back against massive infrastructure projects."
-    },
-    {
-      "id": "42370702883d2723a98c10c3",
-      "title": "OpenAI released a new cybersecurity model. Is that enough?",
-      "url": "https://techcrunch.com/2026/11/05/openai-released-a-new-cybersecurity-model-is-that-enough/",
-      "source": "TechCrunch",
-      "published": "2026-11-05T19:06:12+00:00",
-      "topic": "Models & research",
-      "summary": "OpenAI's newest cybersecurity model comes out as AI labs face scrutiny of their work to protect digital infrastructure."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-02T04:04:40.476200+00:00",
+      "checked": "2026-12-03T08:45:21.813351+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-02T04:04:40.476200+00:00",
+      "checked": "2026-12-03T08:45:21.813351+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-02T04:04:40.476200+00:00",
+      "checked": "2026-12-03T08:45:21.813351+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-02T04:04:40.476200+00:00"
+  "updated": "2026-12-03T08:45:21.813351+00:00"
 }
