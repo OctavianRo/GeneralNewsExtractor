@@ -1,6 +1,159 @@
 {
   "articles": [
     {
+      "id": "1d455940003fd12010d445de",
+      "title": "Silicon Valley, is this your king?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "source": "The Verge",
+      "published": "2026-12-03T23:15:00+00:00",
+      "topic": "Hardware",
+      "summary": "This guy is a genius? Him?"
+    },
+    {
+      "id": "ab09283efa5ed0cec9b68ce5",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "source": "The Verge",
+      "published": "2026-12-03T22:59:14+00:00",
+      "topic": "Models & research",
+      "summary": "The warnings have become dire. \"Do not ignore this."
+    },
+    {
+      "id": "b13ba83398a69013c2091f02",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch",
+      "published": "2026-12-03T22:22:38+00:00",
+      "topic": "Business",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
+    },
+    {
+      "id": "94bcc8641b1b8f6ddf04f86b",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "source": "The Verge",
+      "published": "2026-12-03T20:22:46+00:00",
+      "topic": "Hardware",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change,\na new complaint\nfiled with the United Nations Human Rights Council alleges."
+    },
+    {
+      "id": "d2473b0fef1d2773184b2148",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source": "TechCrunch",
+      "published": "2026-12-03T19:59:55+00:00",
+      "topic": "Hardware",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
+    },
+    {
+      "id": "e80007847ac4e2bdf452d533",
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "source": "The Verge",
+      "published": "2026-12-03T18:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\"\naccording to a blog post\n. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games."
+    },
+    {
+      "id": "cc81c93ee0e11daafa7c4067",
+      "title": "My AI shopping agent failed me on Black Friday",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "source": "The Verge",
+      "published": "2026-12-03T17:42:52+00:00",
+      "topic": "Products & tools",
+      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves the…"
+    },
+    {
+      "id": "d44ee207c5415fbe8a6ba26d",
+      "title": "LinkedIn still has a ton of AI posts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "source": "The Verge",
+      "published": "2026-12-03T17:30:05+00:00",
+      "topic": "Policy & safety",
+      "summary": "The AI content detection company GPTZero\nsays its results show\nthe percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports\nBloomberg\n. That's despite a policy announced in May to\nlimit the visibility of AI slop posts\n, comments, and responses on its platform, which it defines…"
+    },
+    {
+      "id": "a874373c84227709238ac2de",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "source": "TechCrunch",
+      "published": "2026-12-03T16:40:08+00:00",
+      "topic": "Hardware",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers."
+    },
+    {
+      "id": "4f25c40a108b53be25009d8c",
+      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+      "source": "The Verge",
+      "published": "2026-12-03T16:24:27+00:00",
+      "topic": "Policy & safety",
+      "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the\nUS PIRG Education Fund reports\nthat Amazon is \"far along…"
+    },
+    {
+      "id": "1e09a476ae1eea9e48c53d91",
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "source": "TechCrunch",
+      "published": "2026-12-03T15:17:42+00:00",
+      "topic": "Products & tools",
+      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
+    },
+    {
+      "id": "ba70fe8a3d568fa4530bbbfd",
+      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+      "source": "The Verge",
+      "published": "2026-12-03T15:16:24+00:00",
+      "topic": "Policy & safety",
+      "summary": "The joint statement came just after the\nNSA called on agencies\nto speed up their transition to post-quantum cryptography, saying AI companies \"have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic sy …"
+    },
+    {
+      "id": "7753810c8e083fb3fcffd963",
+      "title": "The head of Zocdoc is preparing for a world without websites",
+      "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+      "source": "The Verge",
+      "published": "2026-12-03T15:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics."
+    },
+    {
+      "id": "ab588bf038e299357e2eb562",
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "source": "TechCrunch",
+      "published": "2026-12-03T14:20:33+00:00",
+      "topic": "Products & tools",
+      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic."
+    },
+    {
+      "id": "75746718e51c505f3e6ea193",
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-03T14:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With\nGartner predicting\nthat AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy."
+    },
+    {
+      "id": "30c810b4a78b9e391f3c8f9b",
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-03T14:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage."
+    },
+    {
+      "id": "dc589743ac39496863eb666f",
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "source": "The Verge",
+      "published": "2026-12-03T10:28:30+00:00",
+      "topic": "Policy & safety",
+      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The\njoint statement\n- issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle -\nfollows a…"
+    },
+    {
       "id": "98225834297b63c08789bc9b",
       "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
       "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
@@ -2546,177 +2699,24 @@
       "published": "2026-11-09T14:30:00+00:00",
       "topic": "Models & research",
       "summary": "Alongside former acting Antitrust Division chief Doha Mekki, Kanter recently launched a new tech startup,\nFluxCap\n. The team is stacked with former DOJ staffers and former Palantir engineers, and it's selling an AI-based legal research and analysis tool that helps plaintiffs build and strengthen cases against the kinds of well-heeled companies Kanter and…"
-    },
-    {
-      "id": "f2fd344bf7be2cb6a6e37ae4",
-      "title": "Innovating with AI in the specialty chemicals industry",
-      "url": "https://www.technologyreview.com/2026/11/09/1147654/innovating-with-ai-in-the-special-chemicals-industry/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-09T13:00:00+00:00",
-      "topic": "Models & research",
-      "summary": "As companies look to accelerate innovation with artificial intelligence, cloud computing, and advanced modeling, the primary challenge is connecting new technologies to reliable data, scientific expertise, and the practical realities of bringing products to market. For specialty chemicals manufacturer Lubrizol, digital transformation is all about giving…"
-    },
-    {
-      "id": "f0be6325bfc4dec9fdd9097f",
-      "title": "Here’s the full text of Jensen Huang’s memo to Nvidia",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia",
-      "source": "The Verge",
-      "published": "2026-11-08T22:54:50+00:00",
-      "topic": "Hardware",
-      "summary": "Jensen Huang, Nvidia’s CEO, at media briefing in July 2026. | Photo: Bloomberg via Getty Images\nOn Sunday, Nvidia announced it was\nlaunching an investigation\ninto CEO Jensen Huang's relationship with Alice Huang, an AI executive and agent of the Chinese government."
-    },
-    {
-      "id": "b9c0dd474c98ba84113b49b4",
-      "title": "Apple is racing to make Siri more agentic",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic",
-      "source": "The Verge",
-      "published": "2026-11-08T19:18:19+00:00",
-      "topic": "Products & tools",
-      "summary": "Bloomberg's\nMark Gurman says CEO John Ternus is pressuring AI czar Craig Federighi to\naccelerate the Siri roadmap\nand deliver a powerful AI agent that can compete with OpenAI's Dots or Meta's Muse. While Federighi has delivered a functional version of Siri AI on an incredibly short timeline, the company has no illusions that it's keeping pace with its…"
-    },
-    {
-      "id": "c08233254ab55692344230fc",
-      "title": "Elvis and Eminem rights holders are suing Suno",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029533/elvis-eminem-suno-ai-music-clone-lawsuit",
-      "source": "The Verge",
-      "published": "2026-11-08T17:23:19+00:00",
-      "topic": "Policy & safety",
-      "summary": "Suno is facing yet another\npair of lawsuits\n. A group of rights holders of Elvis Presley's music and the publisher of some of Eminem's biggest records are suing the AI music company, claiming it illegally generates music and lyrics that mimic those artists."
-    },
-    {
-      "id": "1ab28dde47a3074f5d545d3a",
-      "title": "NYT Cooking’s AI assistant saved my weeknight chicken, but almost ruined my cake",
-      "url": "https://www.theverge.com/tech/1029489/nyt-cooking-ai-assistant-review",
-      "source": "The Verge",
-      "published": "2026-11-07T15:50:00+00:00",
-      "topic": "Products & tools",
-      "summary": "Around 7PM each weeknight, I find myself standing in front of the fridge, trying to decide on something for dinner that won't make my husband complain, \"Chicken\nagain\n?\" Yes, I should meal plan more, but I don't, so this is where I'm at. A nightly battle in which the chicken usually wins."
-    },
-    {
-      "id": "b521172828d62613029c51d5",
-      "title": "The US let Nvidia sell chips to an empty office in China",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029483/nvidia-ai-chips-china-blacklist-government",
-      "source": "The Verge",
-      "published": "2026-11-07T15:43:45+00:00",
-      "topic": "Hardware",
-      "summary": "Concerns are being raised that neither the Commerce Department nor Nvidia are doing their due diligence when it comes to vetting Chinese firms cleared to handle the company's H200 AI chips. According to\nThe New York Times\n, New Matrix is on the list of approved firms, yet its offices are empty, \"a hollow gray shell with wires dangling from the ceiling where…"
-    },
-    {
-      "id": "4b429bd7582936e31a06bd96",
-      "title": "AI broke the cybersecurity world. What’s next?",
-      "url": "https://www.theverge.com/podcast/1029038/ai-cybersecurity-hackers-data-breach-dark-age-alex-stamos",
-      "source": "The Verge",
-      "published": "2026-11-07T15:00:00+00:00",
-      "topic": "Models & research",
-      "summary": "Today, I’m talking with Alex Stamos, chief security officer at Cognition and longtime cybersecurity expert, about what a mess cybersecurity is right now. This episode is part one of a special series looking at AI in real life."
-    },
-    {
-      "id": "eecad6fef1daea32eacda32c",
-      "title": "Why a new report on Anthropic automating AI development is alarming researchers",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029126/anthropic-metr-report-accelerating-ai-development",
-      "source": "The Verge",
-      "published": "2026-11-07T12:30:00+00:00",
-      "topic": "Models & research",
-      "summary": "Anthropic CEO Dario Amodei. | Photo: Jason Henry/Bloomberg via Getty Images\nAnthropic is using AI to build more powerful AI."
-    },
-    {
-      "id": "ec2480d446f6212cddc53432",
-      "title": "Crusoe sells troubled Wyoming data center project to Google",
-      "url": "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/",
-      "source": "TechCrunch",
-      "published": "2026-11-07T01:40:28+00:00",
-      "topic": "Hardware",
-      "summary": "The deal highlights the challenges of developing massive AI data centers."
-    },
-    {
-      "id": "6c7191a9daddd03288372f92",
-      "title": "OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
-      "source": "The Verge",
-      "published": "2026-11-06T23:46:18+00:00",
-      "topic": "Business",
-      "summary": "OpenAI is now valued at $1.25 trillion in a new round of funding that has raised another $11 billion, according to\nBloomberg\n. That would make it one of the world's most valuable companies, not long after raising $122 billion from investors in March at a valuation of $852 billion."
-    },
-    {
-      "id": "a7e1415152c9585b8d71bca9",
-      "title": "China reportedly recruited AI exec to spy on Jensen Huang",
-      "url": "https://www.theverge.com/tech/1029338/nvidia-ceo-jensen-huang-china-spy",
-      "source": "The Verge",
-      "published": "2026-11-06T23:00:44+00:00",
-      "topic": "Hardware",
-      "summary": "China's intelligence agency recruited\nMegaspeed\nexecutive Alice Huang to spy on Nvidia CEO Jensen Huang,\naccording to\nThe New York Times\n. The Ministry of State Security (MSS) enlisted her to glean information about American AI chips and \"potentially influence the company to push for its most advanced chips to be made available to China.\"\nMegaspeed\nis a…"
-    },
-    {
-      "id": "b19a52adc818672926aaedfb",
-      "title": "OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation",
-      "url": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/",
-      "source": "TechCrunch",
-      "published": "2026-11-06T22:53:46+00:00",
-      "topic": "Business",
-      "summary": "OpenAI has reportedly raised an additional $11 billion as part of a funding round that hasn't closed yet but is expected to in the coming weeks."
-    },
-    {
-      "id": "f8fe21ba7f368ed10ce0a3c0",
-      "title": "All the latest updates on AI data centers",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/902546/data-centers-ai-energy-power-grids-controversy",
-      "source": "The Verge",
-      "published": "2026-11-06T20:02:22+00:00",
-      "topic": "Hardware",
-      "summary": "From audacious plans about\ndata centers into space\n,\nheated local battles over buildouts\n, and\npotential environmental impacts\n, here’s\nThe Verge\n’s news, coverage, and reporting surrounding data centers and the companies that are building them."
-    },
-    {
-      "id": "c262b9961ff71dc31ad1bfdb",
-      "title": "Hundreds of Artex AI hacking tools found publicly exposed to the web",
-      "url": "https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/",
-      "source": "TechCrunch",
-      "published": "2026-11-06T18:44:38+00:00",
-      "topic": "Products & tools",
-      "summary": "Security researchers found hundreds of servers hosting the penetration testing tool Artex exposed to the internet, allowing anyone access to the hacking tool."
-    },
-    {
-      "id": "2d23850120e57d6c5e320365",
-      "title": "Meta introduces Spaces, a new way to collaborate with your Muse agent",
-      "url": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/",
-      "source": "TechCrunch",
-      "published": "2026-11-06T18:44:20+00:00",
-      "topic": "Products & tools",
-      "summary": "Meta's Muse agents continue to get new features and integrations. Spaces promises to be a new way to interact with the AI helpers."
-    },
-    {
-      "id": "9aeac73058ac351bd96e355b",
-      "title": "Meta’s Muse AI can create custom ‘spaces’ for the version of the app you need right now",
-      "url": "https://www.theverge.com/tech/1028871/meta-muse-ai-spaces",
-      "source": "The Verge",
-      "published": "2026-11-06T18:10:10+00:00",
-      "topic": "Products & tools",
-      "summary": "Meta will now allow you to build customized, app-like experiences within Muse. The\nnew feature, called \"spaces,\"\nallows its AI assistant to build things like a shopping hub, school dashboard, music tracker, trivia game, and more, which you can interact with directly in the Muse app."
-    },
-    {
-      "id": "98f2cdcbd9596f7ba529ed08",
-      "title": "How a Blue Wave midterm might reshape the AI industry",
-      "url": "https://techcrunch.com/podcast/how-a-blue-wave-midterm-might-reshape-the-ai-industry/",
-      "source": "TechCrunch",
-      "published": "2026-11-06T18:00:00+00:00",
-      "topic": "Hardware",
-      "summary": "Democrats’ historic victories in this week’s U.S. midterm elections could also transform the tech industry."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-03T08:45:21.813351+00:00",
+      "checked": "2026-12-04T07:17:46.849806+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-03T08:45:21.813351+00:00",
+      "checked": "2026-12-04T07:17:46.849806+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-03T08:45:21.813351+00:00",
+      "checked": "2026-12-04T07:17:46.849806+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-03T08:45:21.813351+00:00"
+  "updated": "2026-12-04T07:17:46.849806+00:00"
 }
