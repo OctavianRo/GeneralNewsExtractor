@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "8070e13f8298167de8bf94c6",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
+      "published": "2026-12-05T00:14:47+00:00",
+      "topic": "Business",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+    },
+    {
+      "id": "01d91e532b58ddf318b4485a",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch",
+      "published": "2026-12-04T21:02:42+00:00",
+      "topic": "Models & research",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+    },
+    {
       "id": "c2b076fcd4c63414c92aa96c",
       "title": "DoorDash systems were hacked using ‘automated AI tools’",
       "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
@@ -2681,42 +2699,24 @@
       "published": "2026-11-09T16:56:54+00:00",
       "topic": "Business",
       "summary": "Anthropic bought billions of dollars' worth of natural gas turbines in a deal that could give it buyer's remorse."
-    },
-    {
-      "id": "4d2c1dac08712af8587b0117",
-      "title": "Medium’s new TK app brings AI assistance directly into the writing process",
-      "url": "https://techcrunch.com/2026/11/09/mediums-new-tk-app-brings-ai-assistance-directly-into-the-writing-process/",
-      "source": "TechCrunch",
-      "published": "2026-11-09T16:12:28+00:00",
-      "topic": "Products & tools",
-      "summary": "Medium's new writing app embraces AI-assisted writing, despite growing controversy over the technology's role in publishing."
-    },
-    {
-      "id": "5ef96bda92f480d3b9a655ee",
-      "title": "Trump’s 60 Minutes interview touched on AI safety, threat to arrest an AI exec",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029802/trump-60-minutes-ai",
-      "source": "The Verge",
-      "published": "2026-11-09T15:50:38+00:00",
-      "topic": "Policy & safety",
-      "summary": "Asked about AI executives' warnings about\ntheir models' safety\non\n60 Minutes\n, Trump said, \"I think that the risk is not nearly as real as it- as they talk, and I think the risk can be managed, and it's managed.\" He claimed the DOJ is managing that risk, saying, \"We had a situation where somebody was reported to us to be doing something bad with AI. We…"
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-04T19:37:14.922879+00:00",
+      "checked": "2026-12-05T04:07:05.597353+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-04T19:37:14.922879+00:00",
+      "checked": "2026-12-05T04:07:05.597353+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-04T19:37:14.922879+00:00",
+      "checked": "2026-12-05T04:07:05.597353+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-04T19:37:14.922879+00:00"
+  "updated": "2026-12-05T04:07:05.597353+00:00"
 }
