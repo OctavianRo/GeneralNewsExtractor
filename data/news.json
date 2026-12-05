@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "9f4c5b3a363371b36cb78aff",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge",
+      "published": "2026-12-05T15:00:00+00:00",
+      "topic": "Models & research",
+      "summary": "We have a fun episode of\nDecoder\ntoday — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world."
+    },
+    {
       "id": "8070e13f8298167de8bf94c6",
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-09T17:05:43+00:00",
       "topic": "Policy & safety",
       "summary": "As a California state senator, Scott Wiener authored legislation aimed at curbing the risks of advanced AI. Now, after winning a tight congressional race for former Speaker of the House Nancy Pelosi’s open San Francisco seat, he could play a key role in setting federal AI policy."
-    },
-    {
-      "id": "2f05eab281f5e9f67b4e049d",
-      "title": "Anthropic joins AI’s natural gas frenzy, buys $3.4B worth of turbines",
-      "url": "https://techcrunch.com/2026/11/09/anthropic-joins-ais-natural-gas-frenzy-buys-3-4b-worth-of-turbines/",
-      "source": "TechCrunch",
-      "published": "2026-11-09T16:56:54+00:00",
-      "topic": "Business",
-      "summary": "Anthropic bought billions of dollars' worth of natural gas turbines in a deal that could give it buyer's remorse."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-05T04:07:05.597353+00:00",
+      "checked": "2026-12-05T16:08:59.449998+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-05T04:07:05.597353+00:00",
+      "checked": "2026-12-05T16:08:59.449998+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-05T04:07:05.597353+00:00",
+      "checked": "2026-12-05T16:08:59.449998+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-05T04:07:05.597353+00:00"
+  "updated": "2026-12-05T16:08:59.449998+00:00"
 }
