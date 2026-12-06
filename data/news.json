@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "30dcb36e482c6904992c35d6",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "published": "2026-12-05T20:22:40+00:00",
+      "topic": "Models & research",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+    },
+    {
+      "id": "5eba77a44ffc04eb19c81b57",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "published": "2026-12-05T19:49:32+00:00",
+      "topic": "Policy & safety",
+      "summary": "OpenAI and Anthropic released a\njoint statement\nsaying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems."
+    },
+    {
+      "id": "5b5935909a68680576d4b613",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch",
+      "published": "2026-12-05T18:51:03+00:00",
+      "topic": "AI overview",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+    },
+    {
       "id": "9f4c5b3a363371b36cb78aff",
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
       "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
@@ -2672,51 +2699,24 @@
       "published": "2026-11-09T18:09:52+00:00",
       "topic": "Hardware",
       "summary": "Jensen Huang’s alleged affair with a suspected Chinese spy threatens to complicate Nvidia’s lobbying efforts to loosen U.S. chip export restrictions and maintain access to China’s lucrative AI market."
-    },
-    {
-      "id": "cf2829ad74c8e9e2273e5fdb",
-      "title": "Instagram’s Effect Builder makes new filters from AI prompts",
-      "url": "https://www.theverge.com/tech/1030061/instagram-ai-effect-builder-filters",
-      "source": "The Verge",
-      "published": "2026-11-09T18:07:23+00:00",
-      "topic": "Products & tools",
-      "summary": "After expanding its\nEdits app to macOS\nlast week, Instagram's next move is launching this\nEffect Builder\nthat generates custom filters for your Stories posts with AI. Available now for US residents who are over 18, it has a prompt box for describing your filter idea to the chatbot, with an option to attach style reference images."
-    },
-    {
-      "id": "3a3ea27b30526f5b6846e82b",
-      "title": "The future of AI hinges on… Jensen Huang’s sex life?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029990/jensen-huang-the-spy-who-loved-me",
-      "source": "The Verge",
-      "published": "2026-11-09T17:36:08+00:00",
-      "topic": "Hardware",
-      "summary": "Alice Huang - no relation to Jensen - is a former TV reporter. That was before she became\n\"an executive\" at Megaspeed,\nwhich bought $4.8 billion of hard-to-get Nvidia chips, starting around the time she was being photographed with Jensen in a Taipei bar in 2024."
-    },
-    {
-      "id": "847f70281bec59e822d798f6",
-      "title": "Nancy Pelosi’s replacement is ready to regulate AI",
-      "url": "https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-09T17:05:43+00:00",
-      "topic": "Policy & safety",
-      "summary": "As a California state senator, Scott Wiener authored legislation aimed at curbing the risks of advanced AI. Now, after winning a tight congressional race for former Speaker of the House Nancy Pelosi’s open San Francisco seat, he could play a key role in setting federal AI policy."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-05T16:08:59.449998+00:00",
+      "checked": "2026-12-06T00:47:53.365600+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-05T16:08:59.449998+00:00",
+      "checked": "2026-12-06T00:47:53.365600+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-05T16:08:59.449998+00:00",
+      "checked": "2026-12-06T00:47:53.365600+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-05T16:08:59.449998+00:00"
+  "updated": "2026-12-06T00:47:53.365600+00:00"
 }
