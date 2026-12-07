@@ -1,6 +1,60 @@
 {
   "articles": [
     {
+      "id": "99aa42efd920fcb460fd78d3",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch",
+      "published": "2026-12-07T20:00:00+00:00",
+      "topic": "AI overview",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process"
+    },
+    {
+      "id": "8357303e61c7e7711d5b6433",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-07T18:28:21+00:00",
+      "topic": "Policy & safety",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\nsign up here\n."
+    },
+    {
+      "id": "f3ce020785b14be694deb896",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source": "The Verge",
+      "published": "2026-12-07T18:26:12+00:00",
+      "topic": "Products & tools",
+      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms,\nas reported earlier by\nBloomberg\n. In\nan announcement on Monday\n, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents:"
+    },
+    {
+      "id": "659e4dfa9d3fb8ce6c261a06",
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source": "TechCrunch",
+      "published": "2026-12-07T15:47:33+00:00",
+      "topic": "Products & tools",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+    },
+    {
+      "id": "1157ce15155ee67a2c9cd7f8",
+      "title": "Welcome to the age of AI paranoia",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "source": "The Verge",
+      "published": "2026-12-07T12:30:00+00:00",
+      "topic": "AI overview",
+      "summary": "Last week, DreamWorks dropped a new teaser for its upcoming\nShrek 5\nanimated movie. The 10-second clip showed off updated designs for the film's cast of fantasy characters and gave fans a tiny taste of Mike Myers' and Eddie Murphy's performances."
+    },
+    {
+      "id": "0eef94f89e043963aeb6e997",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-07T11:21:08+00:00",
+      "topic": "Models & research",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did\nthe time before\n. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday."
+    },
+    {
       "id": "2a85c7e34ed3dd7f116b953c",
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
       "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
@@ -2645,78 +2699,24 @@
       "published": "2026-11-10T01:27:12+00:00",
       "topic": "Business",
       "summary": "The AI company is expected to set its valuation range this week, the Wall Street Journal reported."
-    },
-    {
-      "id": "05e31abb81030e94daf9e1de",
-      "title": "David Ellison says AI could be the ‘biggest creative unlock in modern history’",
-      "url": "https://www.theverge.com/entertainment/1030510/paramount-skydance-david-ellison-ai",
-      "source": "The Verge",
-      "published": "2026-11-10T00:28:49+00:00",
-      "topic": "AI overview",
-      "summary": "\"I think when you zoom out and look at production, AI really has the potential to be the biggest creative unlock in modern history. The last time we saw anything close to this was really the, you know, advent of CGI and digital composites in the early 90s."
-    },
-    {
-      "id": "44bb6093a440b817c078f5dd",
-      "title": "What could China get from Jensen Huang?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030328/what-could-china-get-from-jensen-huang",
-      "source": "The Verge",
-      "published": "2026-11-09T23:51:58+00:00",
-      "topic": "Hardware",
-      "summary": "It's difficult to overstate Nvidia's power in today's AI landscape. The company's chips are the bedrock upon which advanced AI technology in the US is being built, and demand has consistently outpaced supply for years."
-    },
-    {
-      "id": "38ea5b66d259522356b1fd73",
-      "title": "Everything we know so far about the Nvidia spy scandal targeting CEO Jensen Huang",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-      "source": "The Verge",
-      "published": "2026-11-09T23:07:59+00:00",
-      "topic": "Hardware",
-      "summary": "The leather-jacketed CEO of Nvidia, Jensen Huang, has acknowledged an affair with Megaspeed exec Alice Huang, spurring an investigation by his company and intense discussions worldwide. Recent reporting noted that since last year, US intelligence reports had identified Alice Huang (no relation) as not only the exec for an AI compute company renting access…"
-    },
-    {
-      "id": "79ac4b66951afb869c2b51ef",
-      "title": "The global pledge to use AI for climate good is a cruel joke",
-      "url": "https://www.theverge.com/science/1030252/ai-data-center-climate-pledge-united-nations-cop31",
-      "source": "The Verge",
-      "published": "2026-11-09T21:13:16+00:00",
-      "topic": "AI overview",
-      "summary": "At this point, reading through the latest splashy pledge to use AI for the good of the environment feels like downing a nonalcoholic beer. Admittedly, I'm suspicious from the onset."
-    },
-    {
-      "id": "fc6d536179e6162c05e00b35",
-      "title": "Jensen Huang pulls out of ElevenLabs Summit amid Nvidia controversy",
-      "url": "https://techcrunch.com/2026/11/09/jensen-huang-pulls-out-of-elevenlabs-summit-amid-nvidia-controversy/",
-      "source": "TechCrunch",
-      "published": "2026-11-09T20:09:06+00:00",
-      "topic": "Hardware",
-      "summary": "The Nvidia CEO also pulled out of an Anthropic event earlier."
-    },
-    {
-      "id": "a0dbf5e97194380291567d53",
-      "title": "The backlash about data centers might really just be about electricity",
-      "url": "https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-09T19:35:33+00:00",
-      "topic": "Hardware",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\nsign up here\n."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-07T04:03:34.037113+00:00",
+      "checked": "2026-12-07T20:33:33.544183+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-07T04:03:34.037113+00:00",
+      "checked": "2026-12-07T20:33:33.544183+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-07T04:03:34.037113+00:00",
+      "checked": "2026-12-07T20:33:33.544183+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-07T04:03:34.037113+00:00"
+  "updated": "2026-12-07T20:33:33.544183+00:00"
 }
