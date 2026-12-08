@@ -1,13 +1,31 @@
 {
   "articles": [
     {
+      "id": "f4bbeef1469b43ded7e2ab83",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch",
+      "published": "2026-12-07T23:21:34+00:00",
+      "topic": "Products & tools",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
+    },
+    {
+      "id": "25e08989eeb469a03d4bc17a",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch",
+      "published": "2026-12-07T21:23:35+00:00",
+      "topic": "Hardware",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+    },
+    {
       "id": "99aa42efd920fcb460fd78d3",
       "title": "Suno wants to redefine what counts as AI-generated music with new label",
       "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
       "source": "TechCrunch",
       "published": "2026-12-07T20:00:00+00:00",
       "topic": "AI overview",
-      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process"
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
     },
     {
       "id": "8357303e61c7e7711d5b6433",
@@ -29,7 +47,7 @@
     },
     {
       "id": "659e4dfa9d3fb8ce6c261a06",
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
       "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
       "source": "TechCrunch",
       "published": "2026-12-07T15:47:33+00:00",
@@ -79,7 +97,7 @@
       "source": "TechCrunch",
       "published": "2026-12-06T16:32:36+00:00",
       "topic": "Products & tools",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”"
     },
     {
       "id": "37a15557d782a08091a41497",
@@ -2681,42 +2699,24 @@
       "published": "2026-11-10T13:00:00+00:00",
       "topic": "AI overview",
       "summary": "Hugging Face executive Irene Solaiman warns that growing cyberattacks on open AI platforms could force tighter security restrictions, threatening the accessibility that makes open source communities valuable to developers worldwide."
-    },
-    {
-      "id": "775ac0a390011ca0c2cf43ed",
-      "title": "Otter AI can now follow conversations across 30+ languages",
-      "url": "https://techcrunch.com/2026/11/09/otter-ai-can-now-follow-conversations-across-30-languages/",
-      "source": "TechCrunch",
-      "published": "2026-11-10T07:00:00+00:00",
-      "topic": "AI overview",
-      "summary": "Otter AI just added support for 27 languages and revealed an upcoming feature that can follow along if speakers switch between languages."
-    },
-    {
-      "id": "8a35af252b32001f777c64f3",
-      "title": "Anthropic reportedly plans to move forward with IPO plans",
-      "url": "https://techcrunch.com/2026/11/09/anthropic-reportedly-plans-to-move-forward-with-ipo-plans/",
-      "source": "TechCrunch",
-      "published": "2026-11-10T01:27:12+00:00",
-      "topic": "Business",
-      "summary": "The AI company is expected to set its valuation range this week, the Wall Street Journal reported."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-07T20:33:33.544183+00:00",
+      "checked": "2026-12-08T08:01:54.492998+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-07T20:33:33.544183+00:00",
+      "checked": "2026-12-08T08:01:54.492998+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-07T20:33:33.544183+00:00",
+      "checked": "2026-12-08T08:01:54.492998+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-07T20:33:33.544183+00:00"
+  "updated": "2026-12-08T08:01:54.492998+00:00"
 }
