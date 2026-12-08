@@ -1,6 +1,168 @@
 {
   "articles": [
     {
+      "id": "d52ecee2b6c8055ac266c737",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "source": "The Verge",
+      "published": "2026-12-08T21:31:00+00:00",
+      "topic": "Models & research",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In\nits announcement\n, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography."
+    },
+    {
+      "id": "0f00f103776920d10175e1c6",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "source": "TechCrunch",
+      "published": "2026-12-08T20:32:13+00:00",
+      "topic": "Products & tools",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”"
+    },
+    {
+      "id": "7538cc8cd7e3f0a06a4eaa36",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "TechCrunch",
+      "published": "2026-12-08T19:45:07+00:00",
+      "topic": "Models & research",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
+    },
+    {
+      "id": "c1892ef1eaabffa514c45764",
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "source": "The Verge",
+      "published": "2026-12-08T19:40:46+00:00",
+      "topic": "Hardware",
+      "summary": "The US Department of Justice\nclaims a Chinese tech executive\nworked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by\nThe Associated Press\nand\nThe New York Times\n. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw,…"
+    },
+    {
+      "id": "b53b59c523b29b57d7a7eb0f",
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "source": "The Verge",
+      "published": "2026-12-08T18:21:20+00:00",
+      "topic": "AI overview",
+      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector are…"
+    },
+    {
+      "id": "5a794977e42c60527212e0ca",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "source": "TechCrunch",
+      "published": "2026-12-08T18:04:02+00:00",
+      "topic": "Products & tools",
+      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic."
+    },
+    {
+      "id": "c2895cba1ae6cbbb2d6e67bf",
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "source": "TechCrunch",
+      "published": "2026-12-08T18:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
+    },
+    {
+      "id": "0984068ac1884449b26887ff",
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "source": "The Verge",
+      "published": "2026-12-08T18:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Cora can reference templates from across Canva to generate a design. | Image: Canva\nCanva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently."
+    },
+    {
+      "id": "bf46f0cae61eb4cb5abd6f6f",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-08T17:00:00+00:00",
+      "topic": "Models & research",
+      "summary": "Niantic Spatial has unveiled\nVega\n, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world."
+    },
+    {
+      "id": "2d309876da951494a3ac37f3",
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "source": "The Verge",
+      "published": "2026-12-08T17:00:00+00:00",
+      "topic": "Models & research",
+      "summary": "Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3. Google is announcing its new\nNano Banana 3 image model today\nalongside an updated image generation experience in\nthe Gemini app\n."
+    },
+    {
+      "id": "ce34a5ed73c71f665ada362b",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "source": "TechCrunch",
+      "published": "2026-12-08T16:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
+    },
+    {
+      "id": "7142d3f0558832daca14fd78",
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "source": "TechCrunch",
+      "published": "2026-12-08T16:00:00+00:00",
+      "topic": "AI overview",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
+    },
+    {
+      "id": "0b54ef26a739d21f838fd3ba",
+      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "source": "The Verge",
+      "published": "2026-12-08T16:00:00+00:00",
+      "topic": "AI overview",
+      "summary": "The Ear Note’s headphones and case are equally important. | Image: Nothing\nThe AI gadget era might still be a ways off, but there is one type of product that's already a hit."
+    },
+    {
+      "id": "8a866b97ebd47b059b1327c4",
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "source": "TechCrunch",
+      "published": "2026-12-08T15:41:08+00:00",
+      "topic": "Products & tools",
+      "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games."
+    },
+    {
+      "id": "846bd283e62fe1d96591c794",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source": "TechCrunch",
+      "published": "2026-12-08T15:01:22+00:00",
+      "topic": "Policy & safety",
+      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity."
+    },
+    {
+      "id": "50454235b460d28e9f32effd",
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "source": "TechCrunch",
+      "published": "2026-12-08T14:00:00+00:00",
+      "topic": "Business",
+      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats."
+    },
+    {
+      "id": "f0753e44c943e84c378c2f39",
+      "title": "The Verge’s 2026 in review",
+      "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "source": "The Verge",
+      "published": "2026-12-08T13:35:49+00:00",
+      "topic": "AI overview",
+      "summary": "2026 was a year worth remembering, for better or worse. Over the next month,\nThe Verge\nwill\nonce again\nbe publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends."
+    },
+    {
+      "id": "e197f2b6f671a6ab3dfd3cad",
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "source": "TechCrunch",
+      "published": "2026-12-08T11:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead."
+    },
+    {
       "id": "f4bbeef1469b43ded7e2ab83",
       "title": "Instinct and DoorDash team up for agent-led deliveries",
       "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
@@ -2537,186 +2699,24 @@
       "published": "2026-11-10T18:49:52+00:00",
       "topic": "Products & tools",
       "summary": "OpenAI is looking to make ChatGPT a more robust consumer discovery engine, and a host of new features seek to empower businesses to help it do that."
-    },
-    {
-      "id": "3ec8add99452b34023174e31",
-      "title": "ChatGPT is getting verified AI ‘Business Agents’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030552/openai-chatgpt-business-agents-hub",
-      "source": "The Verge",
-      "published": "2026-11-10T18:00:00+00:00",
-      "topic": "Products & tools",
-      "summary": "ChatGPT is going to let you chat with verified \"Business Agents\" that represent a brand to help you with things like comparison shopping. The feature, available first to \"eligible\" e-commerce and online service businesses in the US, is launching as part of a suite of business-focused features in ChatGPT being\nannounced today in beta\n."
-    },
-    {
-      "id": "c619bb88505937dcdf397de9",
-      "title": "The indie game community is in disarray over AI and Big Walk",
-      "url": "https://www.theverge.com/games/1030994/big-walk-independent-games-festival-igf-ai",
-      "source": "The Verge",
-      "published": "2026-11-10T17:32:47+00:00",
-      "topic": "AI overview",
-      "summary": "Some Independent Games Festival (IGF) jurors published a statement yesterday saying they would not vote for games that use generative AI in \"any capacity.\" Soon after, the developer of indie hit\nBig Walk\nhas published a statement saying it \"sparingly\" used AI in the \"final stretch\" of the game's development to \"help work through difficult technical…"
-    },
-    {
-      "id": "c0148d18638aab6826519e72",
-      "title": "Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks",
-      "url": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/",
-      "source": "TechCrunch",
-      "published": "2026-11-10T17:30:00+00:00",
-      "topic": "Models & research",
-      "summary": "As participants talk, Claude can draft the plan being discussed, map out a timeline on a whiteboard, answer questions in the meeting chat, and access connected work apps to retrieve information, such as last year's figures."
-    },
-    {
-      "id": "25de9b307d30f91026dfc61c",
-      "title": "Anthropic has its own AI-powered office suite now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030709/anthropic-has-its-own-ai-powered-office-suite-now",
-      "source": "The Verge",
-      "published": "2026-11-10T17:30:00+00:00",
-      "topic": "Products & tools",
-      "summary": "For years, Anthropic has been known for its focus on enterprise and coding tools that attract high-flying corporate clients, inspiring competing frontier labs - like OpenAI, SpaceXSI, and Meta - to\ncopy its strategies\n. Earlier this year, Claude Code went through its own particular\nhype cycle\n."
-    },
-    {
-      "id": "9f7428ee17be8abb85265a7d",
-      "title": "Nvidia CEO Jensen Huang’s affair with alleged Chinese spy: a timeline",
-      "url": "https://techcrunch.com/2026/11/10/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TechCrunch",
-      "published": "2026-11-10T17:04:19+00:00",
-      "topic": "Hardware",
-      "summary": "The affair could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure."
-    },
-    {
-      "id": "de59f40c4070218b9f64d96d",
-      "title": "eBay appears to have shut the door on third-party AI agents",
-      "url": "https://www.theverge.com/tech/1030838/ebay-ai-agents-meta-muse-agentic-shopping",
-      "source": "The Verge",
-      "published": "2026-11-10T16:20:30+00:00",
-      "topic": "Products & tools",
-      "summary": "A reader tells\nThe Verge\nthat for several weeks he's had his Muse agent browse and curate a daily digest of watches for sale on platforms like eBay, including a link to listings, price, shipping details, and relevant notes about condition or style. This weekend, though, Muse was unable to pull any links or details from eBay, with Muse saying it was blocked…"
-    },
-    {
-      "id": "8658a0744e2cda3c83edc739",
-      "title": "Google releases Gemini 4 Carbon with agent ‘swarm’ feature",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout",
-      "source": "The Verge",
-      "published": "2026-11-10T16:00:00+00:00",
-      "topic": "Models & research",
-      "summary": "Google says Gemini 4 Carbon \"pushes the frontier even further\" than Argon, referring to the company's other frontier model that\nlaunched only last month\n. The company said Argon will likely remain \"the ideal choice for the majority of software engineering and knowledge work,\" but that Carbon is \"built for tasks that test the limits of a model's intellige …"
-    },
-    {
-      "id": "4ea7969a421c523902f6b1f6",
-      "title": "Google broadens its AI hardware portfolio with two new specialized chips",
-      "url": "https://techcrunch.com/2026/11/10/google-broadens-its-ai-hardware-portfolio-with-two-new-specialized-chips/",
-      "source": "TechCrunch",
-      "published": "2026-11-10T15:54:08+00:00",
-      "topic": "Hardware",
-      "summary": "Google's new tensor processing units (TPUs) broaden its chip portfolio to more use cases: confidential model training and more memory capacity."
-    },
-    {
-      "id": "679acb5039d281a572b7d5a5",
-      "title": "Meta’s AI agent Muse lands on Apple Watch and Android Wear OS",
-      "url": "https://techcrunch.com/2026/11/10/metas-ai-agent-muse-lands-on-apple-watch-and-wear-os/",
-      "source": "TechCrunch",
-      "published": "2026-11-10T15:29:30+00:00",
-      "topic": "Products & tools",
-      "summary": "Users can now interact with Meta’s AI assistant through voice calls, text messages, or dictation on their Apple Watch."
-    },
-    {
-      "id": "c039564e4f55eeeec8043ccd",
-      "title": "Anthropic targets $1.4 trillion IPO",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030703/anthropic-ipo-1-4-trillion",
-      "source": "The Verge",
-      "published": "2026-11-10T14:06:54+00:00",
-      "topic": "Business",
-      "summary": "Anthropic confirmed on Tuesday that its IPO could be one of the biggest ever, even while falling short of previous expectations. Its\nIPO price\nis expected to be between $70.00 and $78.00 per share, which would put its valuation as high as $1.4 trillion, according to the\nThe New York Times\n."
-    },
-    {
-      "id": "5ac8836f0ba144b39fd67983",
-      "title": "Adobe brings AI agents and new creative tools to Photoshop, Premiere, and Firefly",
-      "url": "https://techcrunch.com/2026/11/10/adobe-adds-more-ai-to-its-products-and-launches-an-mcp/",
-      "source": "TechCrunch",
-      "published": "2026-11-10T14:05:10+00:00",
-      "topic": "Products & tools",
-      "summary": "Adobe is taking on Figma with a new prototype builder tool in Firefly."
-    },
-    {
-      "id": "1a56c99530ddc4c22fe174a0",
-      "title": "Anthropic sets IPO price range of $70 to $78 per share to reach an implied valuation of $1.404 trillion",
-      "url": "https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/",
-      "source": "TechCrunch",
-      "published": "2026-11-10T14:01:39+00:00",
-      "topic": "Business",
-      "summary": "The company could end up being worth a hefty $1.404 trillion if its shares list at the top of the price range, on a fully diluted basis."
-    },
-    {
-      "id": "e313ab2892aad27b24def402",
-      "title": "Photoshop, Lightroom, and Premiere are making it easier to remove things",
-      "url": "https://www.theverge.com/tech/1030653/adobe-max-2026-photoshop-premiere-removal-updates",
-      "source": "The Verge",
-      "published": "2026-11-10T14:00:00+00:00",
-      "topic": "Products & tools",
-      "summary": "Photoshop’s Quick Compare feature lets you quickly review a before-and-after comparison of edits. | Image: Adobe\nAdobe is expanding its Creative Cloud apps and Firefly AI platform with new capabilities that aim to make design and editing projects faster and less complicated."
-    },
-    {
-      "id": "90450c1293322385f7d9dfb8",
-      "title": "Spotify’s AI DJ gets new voices, personalities, and an option for less chatter",
-      "url": "https://techcrunch.com/2026/11/10/spotifys-ai-dj-gets-new-voices-personalities-and-an-option-for-less-chatter/",
-      "source": "TechCrunch",
-      "published": "2026-11-10T14:00:00+00:00",
-      "topic": "AI overview",
-      "summary": "Spotify Premium users can now customize their AI DJ with new voices with different personalities, or turn off the commentary between songs."
-    },
-    {
-      "id": "499cff9552f92642d8da1095",
-      "title": "Adobe is going all in on agentic AI",
-      "url": "https://www.theverge.com/tech/1030593/adobe-max-ai-agents-mcp-firefly-assistant-updates",
-      "source": "The Verge",
-      "published": "2026-11-10T14:00:00+00:00",
-      "topic": "Products & tools",
-      "summary": "Adobe is committing itself to the notion that chatbots and AI agents could be your next design assistant, or even automate creative workflows and repetitive tasks on your behalf. Some of the tools and features announced today at Adobe's Max conference in Miami, Florida, include allowing your preferred third-party AI agents to access and change Creative…"
-    },
-    {
-      "id": "3739b5b6833681c55fbe66ed",
-      "title": "After challenging Google’s Android with Cyanogen, its co-founder takes aim at Windows for AI era",
-      "url": "https://techcrunch.com/2026/11/10/after-challenging-googles-android-with-cyanogen-its-co-founder-takes-aim-at-windows-for-ai-era/",
-      "source": "TechCrunch",
-      "published": "2026-11-10T14:00:00+00:00",
-      "topic": "Models & research",
-      "summary": "Kora is set to launch as a free-to-use alternative to Windows, targeting users who rely heavily on AI models and agents."
-    },
-    {
-      "id": "1d8889c9661cfe547bb2e072",
-      "title": "Hands-on with Ring’s new AI drone camera for your home",
-      "url": "https://www.theverge.com/tech/1030601/ring-drone-cam-hands-on-price-release-date-ai-pilot",
-      "source": "The Verge",
-      "published": "2026-11-10T13:30:00+00:00",
-      "topic": "AI overview",
-      "summary": "Ring’s new Drone Cam is a flying indoor security camera. Ring is finally shipping a flying indoor drone camera."
-    },
-    {
-      "id": "697debda975c187536f85150",
-      "title": "Cyberattacks threaten to make open source AI a little less open, Hugging Face exec warns",
-      "url": "https://techcrunch.com/2026/11/10/cyberattacks-threaten-to-make-open-source-ai-a-little-less-open-hugging-face-exec-warns/",
-      "source": "TechCrunch",
-      "published": "2026-11-10T13:00:00+00:00",
-      "topic": "AI overview",
-      "summary": "Hugging Face executive Irene Solaiman warns that growing cyberattacks on open AI platforms could force tighter security restrictions, threatening the accessibility that makes open source communities valuable to developers worldwide."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-08T08:01:54.492998+00:00",
+      "checked": "2026-12-08T22:14:47.888086+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-08T08:01:54.492998+00:00",
+      "checked": "2026-12-08T22:14:47.888086+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-08T08:01:54.492998+00:00",
+      "checked": "2026-12-08T22:14:47.888086+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-08T08:01:54.492998+00:00"
+  "updated": "2026-12-08T22:14:47.888086+00:00"
 }
