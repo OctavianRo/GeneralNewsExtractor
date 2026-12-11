@@ -1,6 +1,69 @@
 {
   "articles": [
     {
+      "id": "15192b221ddbcae2e87ee241",
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "source": "The Verge",
+      "published": "2026-12-11T09:07:13+00:00",
+      "topic": "AI overview",
+      "summary": "On Friday, we told you how garage door opener giant Chamberlain had\nseemingly given itself a forever license to do anything it wants with your data\n, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that."
+    },
+    {
+      "id": "614cdcfa2c6d4773419ee9ea",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch",
+      "published": "2026-12-11T07:41:20+00:00",
+      "topic": "Products & tools",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
+    },
+    {
+      "id": "9d5126d864ba81b80001584e",
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source": "The Verge",
+      "published": "2026-12-10T21:59:56+00:00",
+      "topic": "Products & tools",
+      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to\nHomeView Software Version 27.3\n, which launched today as the first major software update for the\nrecently-released smart display\n,\nas reported by\n9to5Mac\n."
+    },
+    {
+      "id": "b9382a098cc3bf6a4ce4f2c8",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge",
+      "published": "2026-12-10T21:28:16+00:00",
+      "topic": "Hardware",
+      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers,\nas reported earlier by\nBloomberg\n."
+    },
+    {
+      "id": "017c58d8b6d8bb81c52dc283",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "TechCrunch",
+      "published": "2026-12-10T21:14:59+00:00",
+      "topic": "AI overview",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
+    },
+    {
+      "id": "a894a8967ae817681e2b1c2f",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source": "The Verge",
+      "published": "2026-12-10T19:29:32+00:00",
+      "topic": "Models & research",
+      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app,\nthe company says\n. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google."
+    },
+    {
+      "id": "11ef95ff670bb277983f5c8f",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "source": "TechCrunch",
+      "published": "2026-12-10T18:49:39+00:00",
+      "topic": "Models & research",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
+    },
+    {
       "id": "6b94948123ab2faaca1464ba",
       "title": "Cryptography for normies",
       "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
@@ -43,7 +106,7 @@
       "source": "TechCrunch",
       "published": "2026-12-10T14:58:02+00:00",
       "topic": "Hardware",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic."
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic."
     },
     {
       "id": "68e169364fed64d1d81bce0b",
@@ -2636,87 +2699,24 @@
       "published": "2026-11-12T19:42:40+00:00",
       "topic": "Products & tools",
       "summary": "Armed with a team of AI agents, Google researcher Pietro Miotti claimed earlier this week to have discovered a potentially unmapped Maya site in Mexico. There was just one problem: The site had already been discovered and was published in an academic journal last year."
-    },
-    {
-      "id": "76f0f9d265ce6e4d1e1fa545",
-      "title": "Google’s latest Search upgrade promises better answers to your most complicated questions",
-      "url": "https://techcrunch.com/2026/11/12/googles-latest-search-upgrade-promises-better-answers-to-your-most-complicated-questions/",
-      "source": "TechCrunch",
-      "published": "2026-11-12T19:27:45+00:00",
-      "topic": "Models & research",
-      "summary": "Powered by Gemini 4 Hydrogen, Google's AI Mode is getting better at understanding complex queries, surfacing relevant links, and delivering richer visual responses."
-    },
-    {
-      "id": "5e287749a052919098f3627a",
-      "title": "Nectar launches an AI agent to automate creator discovery and outreach for brands",
-      "url": "https://techcrunch.com/2026/11/12/nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brands/",
-      "source": "TechCrunch",
-      "published": "2026-11-12T19:11:00+00:00",
-      "topic": "Products & tools",
-      "summary": "Nectar's new AI agent automates influencer marketing, helping brands discover creators, manage outreach and partnerships, and track campaign results."
-    },
-    {
-      "id": "bd79903a17a4b8df7ffd328a",
-      "title": "Jensen Huang’s exit puts Nvidia’s support for open source in question",
-      "url": "https://techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question/",
-      "source": "TechCrunch",
-      "published": "2026-11-12T18:39:23+00:00",
-      "topic": "Hardware",
-      "summary": "Jensen Huang’s resignation raises questions about Nvidia’s commitment to open source AI, including its Hugging Face acquisition, open-weight models, and advocacy against restrictions, as the company navigates a leadership transition."
-    },
-    {
-      "id": "ce1eab2bbb5c79a9e4f64049",
-      "title": "The Jensen Huang scandal is hardly over",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1032069/jensen-huang-resignation-affair-chips-smuggling",
-      "source": "The Verge",
-      "published": "2026-11-12T17:44:33+00:00",
-      "topic": "Hardware",
-      "summary": "I was certain, until the story of Jensen Huang's second affair hit, that Huang was bulletproof. After all, why wouldn't he be?"
-    },
-    {
-      "id": "cf8aede2b245e7bec292d7ba",
-      "title": "Hugging Face CEO vows to keep fighting for open source AI after Jensen Huang’s exit",
-      "url": "https://techcrunch.com/2026/11/12/hugging-face-ceo-vows-to-keep-fighting-for-open-source-ai-after-jensen-huangs-exit/",
-      "source": "TechCrunch",
-      "published": "2026-11-12T17:36:40+00:00",
-      "topic": "Business",
-      "summary": "Hugging Face's CEO pledged to keep fighting for open source AI after Huang's exit, raising questions about Nvidia's $12.9 billion acquisition."
-    },
-    {
-      "id": "0544f18fda8e323256631f35",
-      "title": "United Airlines blocks AI agents from booking flights, citing cybersecurity risks",
-      "url": "https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/",
-      "source": "TechCrunch",
-      "published": "2026-11-12T17:17:58+00:00",
-      "topic": "Products & tools",
-      "summary": "The airline said it will not allow customers to use AI agents to book flights and manage reservations."
-    },
-    {
-      "id": "0039716ebb4ac156c62a9641",
-      "title": "SoftBank’s billion-dollar loss may have put a cap on AI’s natural gas ambitions",
-      "url": "https://techcrunch.com/2026/11/12/softbanks-billion-dollar-loss-may-have-put-a-cap-on-ais-natural-gas-ambitions/",
-      "source": "TechCrunch",
-      "published": "2026-11-12T17:00:52+00:00",
-      "topic": "Business",
-      "summary": "SoftBank lost over $3 billion preordering natural gas turbines to power AI data centers. Here's what the loss means to power markets."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-10T17:48:20.800178+00:00",
+      "checked": "2026-12-11T09:35:57.746045+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-10T17:48:20.800178+00:00",
+      "checked": "2026-12-11T09:35:57.746045+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-10T17:48:20.800178+00:00",
+      "checked": "2026-12-11T09:35:57.746045+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-10T17:48:20.800178+00:00"
+  "updated": "2026-12-11T09:35:57.746045+00:00"
 }
