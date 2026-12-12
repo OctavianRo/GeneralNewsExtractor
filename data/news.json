@@ -1,6 +1,51 @@
 {
   "articles": [
     {
+      "id": "bf81f85f80fb0163437bf659",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "The Verge",
+      "published": "2026-12-11T23:13:05+00:00",
+      "topic": "Products & tools",
+      "summary": "Now Google's SynthID Detector can also\nspot C2PA content credentials\n, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a\nGoogle-developed watermarking approach\nthat can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including\nOpenAI\n,…"
+    },
+    {
+      "id": "0377ef84a0e9eaf74531d45d",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge",
+      "published": "2026-12-11T19:00:00+00:00",
+      "topic": "Models & research",
+      "summary": "OpenAI is\nrolling out GPT-6.3 Astra\n, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first,\nGPT-6.3 Astra\ncan process this information directly."
+    },
+    {
+      "id": "eaf0444475a5f74f30d489cd",
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-11T18:23:07+00:00",
+      "topic": "Products & tools",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work."
+    },
+    {
+      "id": "3ba506ed22e3b9baecbc7806",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "TechCrunch",
+      "published": "2026-12-11T16:05:06+00:00",
+      "topic": "AI overview",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers."
+    },
+    {
+      "id": "afe76e65272a854f0524e4a4",
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "source": "The Verge",
+      "published": "2026-12-11T13:00:00+00:00",
+      "topic": "Models & research",
+      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a\nspeech at the Council on Foreign Relations\non…"
+    },
+    {
       "id": "15192b221ddbcae2e87ee241",
       "title": "After outcry, Chamberlain decides it doesn’t own your data",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
@@ -2654,69 +2699,24 @@
       "published": "2026-11-12T22:22:28+00:00",
       "topic": "AI overview",
       "summary": "Muse's AI can now place outbound calls to U.S. businesses — but it's not free."
-    },
-    {
-      "id": "a3e1afb4a33deb1bb631451a",
-      "title": "Google’s new Gemini model is better at understanding complicated questions",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1032505/google-search-ai-mode-gemini-4-hydrogen",
-      "source": "The Verge",
-      "published": "2026-11-12T21:55:32+00:00",
-      "topic": "Models & research",
-      "summary": "Google says its new\nGemini 4 Hydrogen\nmodel can give more helpful answers to complex questions, including \"questions with multiple parts, hard-to-understand typos, or highly specific requests.\" The new model can break down your questions and address each part in its responses. It's\navailable starting today\nin search, the Gemini app, all tiers of Google AI…"
-    },
-    {
-      "id": "07a62a8bb6b160cd51f5174a",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/11/12/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TechCrunch",
-      "published": "2026-11-12T21:35:00+00:00",
-      "topic": "Hardware",
-      "summary": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure."
-    },
-    {
-      "id": "9f9ef1f7c9cc007bd12568f5",
-      "title": "Nebius tests the neocloud playbook with $40 billion in planned spending",
-      "url": "https://techcrunch.com/2026/11/12/nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending/",
-      "source": "TechCrunch",
-      "published": "2026-11-12T21:27:10+00:00",
-      "topic": "Business",
-      "summary": "Nebius plans to fund its $40 billion AI infrastructure expansion through customer prepayments and loans, even as delays at a Microsoft data center raise questions about its financing model."
-    },
-    {
-      "id": "eeb3027690b25fcf558b3727",
-      "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
-      "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-12T20:16:24+00:00",
-      "topic": "Hardware",
-      "summary": "Representatives from Nvidia told Illinois representative Bill Foster that it would be technically possible to implement the anti-smuggling measures called for in the Chip Security Act, Foster told\nMIT Technology Review\nin an interview on Thursday, even while an industry group claimed they were “potentially infeasible.”\nFoster, a Democrat who serves on the…"
-    },
-    {
-      "id": "a20d1e6a0e529bc1715f1ee0",
-      "title": "No, AI agents did not discover a previously unknown Maya site",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1032125/ai-agents-maya-site-archeology-discovery",
-      "source": "The Verge",
-      "published": "2026-11-12T19:42:40+00:00",
-      "topic": "Products & tools",
-      "summary": "Armed with a team of AI agents, Google researcher Pietro Miotti claimed earlier this week to have discovered a potentially unmapped Maya site in Mexico. There was just one problem: The site had already been discovered and was published in an academic journal last year."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-11T09:35:57.746045+00:00",
+      "checked": "2026-12-12T03:58:33.894268+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-11T09:35:57.746045+00:00",
+      "checked": "2026-12-12T03:58:33.894268+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-11T09:35:57.746045+00:00",
+      "checked": "2026-12-12T03:58:33.894268+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-11T09:35:57.746045+00:00"
+  "updated": "2026-12-12T03:58:33.894268+00:00"
 }
