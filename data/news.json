@@ -1,6 +1,69 @@
 {
   "articles": [
     {
+      "id": "13c687123e33893b6efe0244",
+      "title": "The AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-14T18:07:49+00:00",
+      "topic": "Models & research",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\nsign up here\n."
+    },
+    {
+      "id": "a8f9f6b7470cac8adbd50b47",
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "source": "The Verge",
+      "published": "2026-12-14T17:37:01+00:00",
+      "topic": "Products & tools",
+      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems\nfacing Apple's new CEO\nwhen he took over for Tim Cook earlier this year, as the company continues to lag behind the likes of Google, Microsoft, and OpenAI. But in…"
+    },
+    {
+      "id": "a169ae359371af10b98fdd00",
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "source": "The Verge",
+      "published": "2026-12-14T17:00:00+00:00",
+      "topic": "Models & research",
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here."
+    },
+    {
+      "id": "7ce666b206b068e8f985d5ce",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "TechCrunch",
+      "published": "2026-12-14T17:00:00+00:00",
+      "topic": "Models & research",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
+    },
+    {
+      "id": "34e3f7bbc21577ad158e3541",
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "source": "The Verge",
+      "published": "2026-12-14T15:27:04+00:00",
+      "topic": "Policy & safety",
+      "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to\na report from\nPolitico\n. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at…"
+    },
+    {
+      "id": "4d2081e7300d2add14783428",
+      "title": "Stack Overflow’s boss insists it isn’t dying",
+      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "source": "The Verge",
+      "published": "2026-12-14T15:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time."
+    },
+    {
+      "id": "833f860e6b5bed5137037dcb",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-14T10:00:00+00:00",
+      "topic": "Models & research",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors in various specialties to learn…"
+    },
+    {
       "id": "147ee710fd9342b7d31e5f34",
       "title": "Claude users’ biggest request is AI safety",
       "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
@@ -8,6 +71,15 @@
       "published": "2026-12-13T19:33:17+00:00",
       "topic": "Models & research",
       "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+    },
+    {
+      "id": "d6b51986fa2d06b20ed6400b",
+      "title": "There’s more to the AI viking slop that’s circulating on the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
+      "source": "TechCrunch",
+      "published": "2026-12-13T16:00:00+00:00",
+      "topic": "AI overview",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
     },
     {
       "id": "5c4642ceada790708415cc27",
@@ -2627,96 +2699,24 @@
       "published": "2026-11-15T23:30:00+00:00",
       "topic": "Business",
       "summary": "Bharat Semi says it has secured design wins for its AI-enabled sensor technology with companies, including General Atomics."
-    },
-    {
-      "id": "9bfb2ab667837ec0affdf83f",
-      "title": "Is bad news for Jensen Huang also bad news for the AI industry?",
-      "url": "https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/",
-      "source": "TechCrunch",
-      "published": "2026-11-15T21:56:35+00:00",
-      "topic": "Hardware",
-      "summary": "\"Jensen is Nvidia, right? And so much of this economy is riding on Nvidia.\""
-    },
-    {
-      "id": "6c2c64409dfbba0f00e1fc81",
-      "title": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
-      "source": "The Verge",
-      "published": "2026-11-15T19:15:43+00:00",
-      "topic": "Hardware",
-      "summary": "Unsurprisingly, following the scandal involving now-former Nvidia CEO Jensen Huang and a suspected Chinese spy, Congress is looking to further restrict exports of AI chips. Both Democrats and Republicans have voiced support for various measures and bills that would tighten rules and have demanded that Huang and other Nvidia leaders testify before Congress."
-    },
-    {
-      "id": "13482003797f2776b71cf048",
-      "title": "An overview of Jensen Huang’s messy days",
-      "url": "https://www.theverge.com/column/1033943/jensen-huang-nvidia-china-spying-scandal-resignation",
-      "source": "The Verge",
-      "published": "2026-11-15T13:00:00+00:00",
-      "topic": "Policy & safety",
-      "summary": "On October 29th,\nThe New York Times\nreported that Nvidia co-founder and\nshowman\nCEO Jensen Huang\nappeared to be the target\nof a Chinese spy plot. Any major tech CEO potentially being compromised by the Chinese government is concerning - especially Jensen Huang."
-    },
-    {
-      "id": "0dac5bc8bd77a78df1260cd1",
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "url": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "source": "TechCrunch",
-      "published": "2026-11-14T17:30:00+00:00",
-      "topic": "Business",
-      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
-    },
-    {
-      "id": "6c2539c06ead4df205307d96",
-      "title": "The OpenAI board member who fired Sam Altman says we still can’t trust AI CEOs",
-      "url": "https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview",
-      "source": "The Verge",
-      "published": "2026-11-14T15:00:00+00:00",
-      "topic": "Models & research",
-      "summary": "Today, I’m talking with Helen Toner, the executive director of the Center for Security and Emerging Technology at Georgetown University. This episode is part two of our series on AI in real life."
-    },
-    {
-      "id": "96048276e5de0ccf8cbe79a8",
-      "title": "Amazon has a plan to index the world’s online shopping data",
-      "url": "https://www.theverge.com/tech/1033697/amazon-world-product-graph-ai-search",
-      "source": "The Verge",
-      "published": "2026-11-13T23:49:11+00:00",
-      "topic": "Products & tools",
-      "summary": "Amazon has plans to build a vault of data on every product sold anywhere on the internet, even products Amazon doesn't sell, and make the information available through its own site, according to\nReuters\n. The project, called the \"World Product Graph,\" is meant to make it less likely that shoppers leave Amazon to do their product research on Reddit or…"
-    },
-    {
-      "id": "a53b6d6797d1d8cee9d094bf",
-      "title": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
-      "url": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
-      "source": "TechCrunch",
-      "published": "2026-11-13T22:43:00+00:00",
-      "topic": "Business",
-      "summary": "Nvidia poured tens of billions into AI startups under Huang. Without him at the helm, founders and VCs are bracing for smaller checks and lower valuations."
-    },
-    {
-      "id": "754f24889ed9e00a6da88e40",
-      "title": "ChatGPT Wallet lets OpenAI’s Dots agents make purchases for you",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet",
-      "source": "The Verge",
-      "published": "2026-11-13T20:45:10+00:00",
-      "topic": "Products & tools",
-      "summary": "After adding a card to the wallet, your Dots agents can use it to buy things in response to your prompts, but they'll check in with you each time before checking out. OpenAI's\nsupport page\nsays every purchase with ChatGPT Wallet requires a security check with biometric verification like Face ID or a fingerprint scan."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-14T02:21:25.395203+00:00",
+      "checked": "2026-12-14T18:40:42.168591+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-14T02:21:25.395203+00:00",
+      "checked": "2026-12-14T18:40:42.168591+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-14T02:21:25.395203+00:00",
+      "checked": "2026-12-14T18:40:42.168591+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-14T02:21:25.395203+00:00"
+  "updated": "2026-12-14T18:40:42.168591+00:00"
 }
