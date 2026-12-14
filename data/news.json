@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "147ee710fd9342b7d31e5f34",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "published": "2026-12-13T19:33:17+00:00",
+      "topic": "Models & research",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+    },
+    {
+      "id": "5c4642ceada790708415cc27",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source": "TechCrunch",
+      "published": "2026-12-13T16:00:00+00:00",
+      "topic": "AI overview",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+    },
+    {
+      "id": "2cc31cfc788505769965b190",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch",
+      "published": "2026-12-13T15:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+    },
+    {
       "id": "6cdfccfe5e211bc722cc0402",
       "title": "Researchers derailed AI cyberattacks with video games",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
@@ -2672,51 +2699,24 @@
       "published": "2026-11-13T20:45:10+00:00",
       "topic": "Products & tools",
       "summary": "After adding a card to the wallet, your Dots agents can use it to buy things in response to your prompts, but they'll check in with you each time before checking out. OpenAI's\nsupport page\nsays every purchase with ChatGPT Wallet requires a security check with biometric verification like Face ID or a fingerprint scan."
-    },
-    {
-      "id": "b96c8f1ce3eaba55d8f9d7ee",
-      "title": "AI agent startup LangChain hits $3B valuation",
-      "url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
-      "source": "TechCrunch",
-      "published": "2026-11-13T19:37:57+00:00",
-      "topic": "Products & tools",
-      "summary": "LangChain now claims 7,000 customers of its model and platform agnostic agent management tool LangSmith."
-    },
-    {
-      "id": "6669a4d19d8d97224289adfc",
-      "title": "Export-banned Nvidia chips are behind China’s most powerful AI models — uh-oh, Jensen!",
-      "url": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/",
-      "source": "TechCrunch",
-      "published": "2026-11-13T18:40:30+00:00",
-      "topic": "Hardware",
-      "summary": "New research shows the most advanced AI models from China were trained on banned Nvidia chips."
-    },
-    {
-      "id": "cd336cbdb7962f39cc94b911",
-      "title": "ChatGPT’s new Wallet lets AI agents shop and check out for you",
-      "url": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/",
-      "source": "TechCrunch",
-      "published": "2026-11-13T16:00:12+00:00",
-      "topic": "Products & tools",
-      "summary": "ChatGPT Wallet lets AI agents shop and check out on users' behalf, starting with a limited rollout to U.S. Pro subscribers."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-13T09:56:09.158620+00:00",
+      "checked": "2026-12-14T02:21:25.395203+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-13T09:56:09.158620+00:00",
+      "checked": "2026-12-14T02:21:25.395203+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-13T09:56:09.158620+00:00",
+      "checked": "2026-12-14T02:21:25.395203+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-13T09:56:09.158620+00:00"
+  "updated": "2026-12-14T02:21:25.395203+00:00"
 }
