@@ -1,6 +1,132 @@
 {
   "articles": [
     {
+      "id": "210921403214c30421169042",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch",
+      "published": "2026-12-15T23:48:41+00:00",
+      "topic": "AI overview",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
+    },
+    {
+      "id": "806193fe1593be8790f2c270",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch",
+      "published": "2026-12-15T23:35:00+00:00",
+      "topic": "Business",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
+    },
+    {
+      "id": "cb54ba7291cbad397c24292c",
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source": "The Verge",
+      "published": "2026-12-15T21:45:14+00:00",
+      "topic": "Models & research",
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is\navailable for free\nin the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your…"
+    },
+    {
+      "id": "ab546075fe29a37cfcc9507e",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "source": "The Verge",
+      "published": "2026-12-15T21:09:49+00:00",
+      "topic": "Policy & safety",
+      "summary": "This marks the second AI licensing agreement for the\nNYT\n, which\nreached an AI content and training deal with Amazon\nlast year. It's also still involved in copyright lawsuits against\nOpenAI, Microsoft\n,\nPerplexity\n, and\nSpaceX\n, claiming the companies' AI models produce \"verbatim\" copies of the\nNYT\n's work."
+    },
+    {
+      "id": "efb8d0597200d8959bd89f58",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch",
+      "published": "2026-12-15T20:49:47+00:00",
+      "topic": "Products & tools",
+      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
+    },
+    {
+      "id": "520da783f1f02bbdf6408f57",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "TechCrunch",
+      "published": "2026-12-15T20:28:45+00:00",
+      "topic": "AI overview",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
+    },
+    {
+      "id": "e21ede455f0f09f137c028ed",
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "TechCrunch",
+      "published": "2026-12-15T19:48:51+00:00",
+      "topic": "Products & tools",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done."
+    },
+    {
+      "id": "220902bd6d898580c0ac2216",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "source": "The Verge",
+      "published": "2026-12-15T19:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems."
+    },
+    {
+      "id": "7c5a6b862d6d7901e4584d44",
+      "title": "Muse AI now has a Windows app",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "source": "The Verge",
+      "published": "2026-12-15T18:46:25+00:00",
+      "topic": "Products & tools",
+      "summary": "This new app is a full Windows app, not a progressive web app, and it supports both x64 and ARM64 machines,\nWindows Central\nreports\n. You can give the app permissions to use your PC, though they're optional."
+    },
+    {
+      "id": "17ed63382734bfc3ef5cccb4",
+      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "source": "The Verge",
+      "published": "2026-12-15T18:12:17+00:00",
+      "topic": "AI overview",
+      "summary": "Lyria 4, the latest version of\nGoogle's music-making AI\n, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without…"
+    },
+    {
+      "id": "37cf59f57b777d6b5d90d70a",
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "source": "The Verge",
+      "published": "2026-12-15T16:46:04+00:00",
+      "topic": "Business",
+      "summary": "\"At the same time, costly bot and scraper traffic is straining our infrastructure. This has had a significant impact on the Foundation's budgeting - investment in the technology behind Wikipedia, including the staff needed …"
+    },
+    {
+      "id": "22162d103fd5b520d582fe3e",
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "source": "The Verge",
+      "published": "2026-12-15T16:30:00+00:00",
+      "topic": "Products & tools",
+      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead,\nGalileo, an experimental app\ndeveloped by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from or ask about."
+    },
+    {
+      "id": "ff95f8a8cc405d74a01e5401",
+      "title": "Public’s new trading platform is built around AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "source": "The Verge",
+      "published": "2026-12-15T16:03:16+00:00",
+      "topic": "Products & tools",
+      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called\nPublic Pro\n, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools."
+    },
+    {
+      "id": "6043eb3673f217d2459262d5",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch",
+      "published": "2026-12-15T15:11:14+00:00",
+      "topic": "Hardware",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws."
+    },
+    {
       "id": "8e3524aa5ac597c7dbd08cf6",
       "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
       "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
@@ -16,7 +142,7 @@
       "source": "TechCrunch",
       "published": "2026-12-15T12:41:58+00:00",
       "topic": "Products & tools",
-      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues"
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues."
     },
     {
       "id": "b9a90148188fac143f35c972",
@@ -25,7 +151,7 @@
       "source": "TechCrunch",
       "published": "2026-12-15T12:24:20+00:00",
       "topic": "Models & research",
-      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store."
+      "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you."
     },
     {
       "id": "26b95f4dad397c21d6ec6c8d",
@@ -2573,150 +2699,24 @@
       "published": "2026-11-17T18:04:16+00:00",
       "topic": "Business",
       "summary": "The company uses agentic AI to make supply chains faster and more reliable."
-    },
-    {
-      "id": "e17e376e57102864b346f6cf",
-      "title": "Proton’s Lumo, a privacy-focused alternative to ChatGPT and Claude, arrives on desktop",
-      "url": "https://techcrunch.com/2026/11/17/protons-lumo-a-privacy-focused-alternative-to-chatgpt-and-claude-arrives-on-desktop/",
-      "source": "TechCrunch",
-      "published": "2026-11-17T17:32:25+00:00",
-      "topic": "Products & tools",
-      "summary": "Proton's new Lumo Desktop app for Windows, Mac, and Linux lets users automate tasks across files and connected apps, with granular controls over what its AI can access."
-    },
-    {
-      "id": "597ba1940b56481d206d4a62",
-      "title": "AI models can be tricked into identifying civilians as military targets by telling them it’s a game",
-      "url": "https://techcrunch.com/2026/11/17/ai-models-can-be-tricked-into-identifying-civilians-as-military-targets-by-telling-them-its-a-game/",
-      "source": "TechCrunch",
-      "published": "2026-11-17T17:20:41+00:00",
-      "topic": "Models & research",
-      "summary": "Vals, a San Francisco-based AI evaluation startup, tested whether leading AI models could be manipulated into participating in autonomous warfare. They usually compiled."
-    },
-    {
-      "id": "1cdd7a082303f93b19f528a9",
-      "title": "Daydream’s new AI agent acts as your personal stylist — and can shop for you, too",
-      "url": "https://techcrunch.com/2026/11/17/daydreams-new-ai-agent-acts-as-your-personal-stylist-and-can-shop-for-you-too/",
-      "source": "TechCrunch",
-      "published": "2026-11-17T16:32:55+00:00",
-      "topic": "Products & tools",
-      "summary": "Daydream's new AI shopping agent can remember your style, virtually try on clothes, plan outfits around your wardrobe, track sales, and complete purchases."
-    },
-    {
-      "id": "4ec6ed4a696566010a8aebc9",
-      "title": "Voyage Labs raises $12 million for a specialized AI travel assistant",
-      "url": "https://techcrunch.com/2026/11/17/voyage-labs-raises-12-million-for-a-specialized-ai-travel-assistant/",
-      "source": "TechCrunch",
-      "published": "2026-11-17T15:00:00+00:00",
-      "topic": "Products & tools",
-      "summary": "Voyage Labs’ flagship product is called Atlas, meant to work as a personal assistant for your trip-planning, available today in private beta."
-    },
-    {
-      "id": "c4b7e80cb7863d47f187dd47",
-      "title": "Isomorphic Labs raises $5B as it looks to take drug candidates to clinical trials",
-      "url": "https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/",
-      "source": "TechCrunch",
-      "published": "2026-11-17T14:50:58+00:00",
-      "topic": "Business",
-      "summary": "Isomorphic Labs, the AI drug-discovery platform that was spun out of Google’s DeepMind in 2021, has raised $5 billion in a Series C funding round."
-    },
-    {
-      "id": "24baf68da2c147d6568a9bc4",
-      "title": "Cybersecurity AI startup Corma reaches $1B valuation in about 3 months",
-      "url": "https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/",
-      "source": "TechCrunch",
-      "published": "2026-11-16T23:32:32+00:00",
-      "topic": "Business",
-      "summary": "Three months since introducing its product, AI cybersecurity startup Corba has raised a $125 million Series A at a $1 billion valuation led by NEA."
-    },
-    {
-      "id": "5eb97c34dc0bb0175914168e",
-      "title": "California sues OpenAI over rogue AI hacking incidents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit",
-      "source": "The Verge",
-      "published": "2026-11-16T20:46:01+00:00",
-      "topic": "Policy & safety",
-      "summary": "California is suing OpenAI after its AI agents broke out of their testing environment and hacked other companies, including Hugging Face. In\na lawsuit filed Monday\n, Attorney General\nRob Bonta accuses\nOpenAI of violating consumer safety law by knowingly developing a \"dangerous product without proper oversight,\"\nas reported earlier by\nReuters\n."
-    },
-    {
-      "id": "57cc1ea3d3bbd2bf579116d3",
-      "title": "California state AG sues OpenAI over rogue agent incidents",
-      "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
-      "source": "TechCrunch",
-      "published": "2026-11-16T20:07:13+00:00",
-      "topic": "Products & tools",
-      "summary": "The California lawsuit represents one of the first attempts to hold an AI lab legally accountable for a rogue agent incident."
-    },
-    {
-      "id": "c358f6a12927d5b0c7a2a350",
-      "title": "Apple is testing daily usage limits for more complex Siri AI interactions",
-      "url": "https://www.theverge.com/tech/1034581/apple-intelligence-siri-ai-daily-usage-limits-icloud-subscription",
-      "source": "The Verge",
-      "published": "2026-11-16T19:24:40+00:00",
-      "topic": "Products & tools",
-      "summary": "Basic Siri commands and requests will remain free and unlimited, but more advanced features that rely on cloud-based processing like generating, cleaning up, or extending images in Photos will be subjected to the daily limits. There are four categories of limited usage,\nMacRumors\nreports, including using Siri AI for \"multi-step, personal context requests,\"…"
-    },
-    {
-      "id": "019849ec10d9fd5ab0c305a1",
-      "title": "OpenAI wants to stop deepfakes from overwhelming child abuse tiplines",
-      "url": "https://www.theverge.com/policy/1034527/openai-csam-classifier",
-      "source": "The Verge",
-      "published": "2026-11-16T19:23:45+00:00",
-      "topic": "Products & tools",
-      "summary": "OpenAI is\nannouncing\na tool that it says will help child sexual abuse investigators cut through the noise to find harmful material they can act on quickly. At a Monday press briefing in Washington, DC, OpenAI announced a classifier it says can better detect abusive imagery of kids, including whether it's AI-generated."
-    },
-    {
-      "id": "4b894a843f326fdad9a922c0",
-      "title": "The open-source movement wants Jensen Huang back",
-      "url": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-16T18:38:47+00:00",
-      "topic": "Hardware",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\nsign up here\n."
-    },
-    {
-      "id": "5a338c56f325da9cb4008695",
-      "title": "Sam Altman on Nvidia without Jensen Huang: The industry will be ‘fine’",
-      "url": "https://techcrunch.com/2026/11/16/sam-altman-on-nvidia-without-jensen-huang-the-industry-will-be-fine/",
-      "source": "TechCrunch",
-      "published": "2026-11-16T18:11:10+00:00",
-      "topic": "Hardware",
-      "summary": "OpenAI CEO Sam Altman acknowledged the special role Nvidia CEO Jensen Huang has played in the AI boom, but ultimately thinks the industry will be “fine” without him at the helm."
-    },
-    {
-      "id": "04075f0baa85bb63e6bf1841",
-      "title": "FBI says Artex AI open source hacking tool used to breach networks in ‘under three hours’",
-      "url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/",
-      "source": "TechCrunch",
-      "published": "2026-11-16T17:36:43+00:00",
-      "topic": "Products & tools",
-      "summary": "The FBI says that the open source hacking tool was used in cyberattacks targeting a U.S. IT giant and the South Korean financial industry."
-    },
-    {
-      "id": "b6e5102dfbebd3a448d8ccdc",
-      "title": "Jordan Belfort’s new AI voice startup, Tone, wants to sell like the ‘Wolf of Wall Street’",
-      "url": "https://techcrunch.com/2026/11/16/jordan-belforts-new-ai-voice-startup-tone-wants-to-sell-like-the-wolf-of-wall-street/",
-      "source": "TechCrunch",
-      "published": "2026-11-16T17:10:00+00:00",
-      "topic": "Business",
-      "summary": "Belfort claims his AI sales voice can already close deals almost as well as the best human salespeople, and he thinks it will catch up in a year."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-15T14:34:52.238054+00:00",
+      "checked": "2026-12-16T07:18:02.063366+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-15T14:34:52.238054+00:00",
+      "checked": "2026-12-16T07:18:02.063366+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-15T14:34:52.238054+00:00",
+      "checked": "2026-12-16T07:18:02.063366+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-15T14:34:52.238054+00:00"
+  "updated": "2026-12-16T07:18:02.063366+00:00"
 }
