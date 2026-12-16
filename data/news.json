@@ -1,6 +1,132 @@
 {
   "articles": [
     {
+      "id": "a34afa437a6d9b46b67b3858",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "source": "The Verge",
+      "published": "2026-12-16T18:30:00+00:00",
+      "topic": "AI overview",
+      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US\nas a beta feature\nthat lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for the next step on a travel itinerary you gave Muse, or telling the AI…"
+    },
+    {
+      "id": "4f754e2a41a9af21f566e5c4",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "source": "The Verge",
+      "published": "2026-12-16T18:20:59+00:00",
+      "topic": "AI overview",
+      "summary": "On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a\nblog post\nthat Google would soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.\" Parents will also get access to similar options for their kids' accounts."
+    },
+    {
+      "id": "cf427f988965fe4f79ceb5f1",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "source": "TechCrunch",
+      "published": "2026-12-16T18:00:00+00:00",
+      "topic": "Business",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
+    },
+    {
+      "id": "ea8eb6cc78eee08274dfeaea",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source": "TechCrunch",
+      "published": "2026-12-16T17:39:53+00:00",
+      "topic": "AI overview",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
+    },
+    {
+      "id": "7d6eb1fe070a1c38d6bae297",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "source": "The Verge",
+      "published": "2026-12-16T16:33:19+00:00",
+      "topic": "Products & tools",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of core products and platforms,…"
+    },
+    {
+      "id": "1b15cdfebb47abed1255ccf7",
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "source": "TechCrunch",
+      "published": "2026-12-16T15:54:58+00:00",
+      "topic": "Business",
+      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools."
+    },
+    {
+      "id": "aef5335eb7a175c95ce9fce7",
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "source": "The Verge",
+      "published": "2026-12-16T15:45:27+00:00",
+      "topic": "Products & tools",
+      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to\nblock them entirely\n. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency…"
+    },
+    {
+      "id": "7ab54a461168ded830e9b7b3",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-16T14:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time."
+    },
+    {
+      "id": "22171ce007e44ec9c3289c7c",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source": "TechCrunch",
+      "published": "2026-12-16T14:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images."
+    },
+    {
+      "id": "c53bd663f882149e5ced2f26",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-16T13:30:00+00:00",
+      "topic": "Hardware",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception."
+    },
+    {
+      "id": "7cbe778296143b402597e28a",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "source": "The Verge",
+      "published": "2026-12-16T13:13:06+00:00",
+      "topic": "Policy & safety",
+      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first\nreported\nby\nThe New York Times\n, comes amid mounting concerns that AI companies are racing to build…"
+    },
+    {
+      "id": "b252a38a2ae5174ed0557701",
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-16T13:00:00+00:00",
+      "topic": "Models & research",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of…"
+    },
+    {
+      "id": "3fce5f4bf46a5d054205bb38",
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "source": "The Verge",
+      "published": "2026-12-16T13:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Skydive is part of ChatGPT's desktop app, and it's available only for MacOS right now. You need a Pro account ($100 per month) or higher to access it, and need to let Skydive record your audio and screen content."
+    },
+    {
+      "id": "bcc6d708a481007e9280fec7",
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "source": "The Verge",
+      "published": "2026-12-16T12:00:00+00:00",
+      "topic": "AI overview",
+      "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries."
+    },
+    {
       "id": "210921403214c30421169042",
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
       "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
@@ -2573,150 +2699,24 @@
       "published": "2026-11-18T14:42:44+00:00",
       "topic": "AI overview",
       "summary": "You go to the movies and see\nSam Altman\nbeing played with nauseating intensity by Andrew Garfield, and go back home to find that Elon Musk has released a\nGrok-fied version of\nThe Odyssey\n. You try to watch it, but it feels like a long, unskippable mobile ad."
-    },
-    {
-      "id": "ddf152f6d3b592a40ce9a00b",
-      "title": "Will Wright’s next game uses AI to map your memories",
-      "url": "https://www.theverge.com/games/1036140/will-wright-mymems-ai-game-interview",
-      "source": "The Verge",
-      "published": "2026-11-18T14:00:00+00:00",
-      "topic": "AI overview",
-      "summary": "The\nMyMems\nwebsite\ndescribes the mobile game as a \"social simulation\" with worlds \"built from your memories and the people who shaped you.\" You can add \"memories\" to your game, like speaking a short story to your phone, and those memories are ge …"
-    },
-    {
-      "id": "fcf93c416202eb38a45dd0e1",
-      "title": "Nvidia isn’t selling any more AI chips to China",
-      "url": "https://www.theverge.com/tech/1036445/nvidia-h200-ai-chips-china-stop-selling",
-      "source": "The Verge",
-      "published": "2026-11-18T13:01:05+00:00",
-      "topic": "Hardware",
-      "summary": "\"Our guidance ⁠does not have any licensed Hopper data center products included, and we are no longer shipping ​licenced Hopper data center products to China,\"\nKress said\n. She did not explain why Nvidia was ceasing its H200 processor shipments or …"
-    },
-    {
-      "id": "00b7a83010aaeca9a87572c3",
-      "title": "Felicis leads $7.5M bet on Unsiloed AI to make enterprise documents usable by AI agents",
-      "url": "https://techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents/",
-      "source": "TechCrunch",
-      "published": "2026-11-18T12:00:00+00:00",
-      "topic": "Products & tools",
-      "summary": "With a team of just seven, Unsiloed AI plans to compete with tech giants and specialized startups in the crowded AI document-processing market."
-    },
-    {
-      "id": "7910f56b348bc37fcbcc0743",
-      "title": "India’s Humyn Labs raises $47M to feed US robotics companies the data they need",
-      "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
-      "source": "TechCrunch",
-      "published": "2026-11-18T11:30:00+00:00",
-      "topic": "Business",
-      "summary": "Founded in February, Humyn Labs competes with startups such as Mecka AI and XDOF, with about 90% of its revenue coming from the U.S."
-    },
-    {
-      "id": "942518637ca001c7d15439b6",
-      "title": "Suno now lets you make AI videos for your AI music",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1036415/suno-visuals-ai-generated-video-images-feature",
-      "source": "The Verge",
-      "published": "2026-11-18T11:16:53+00:00",
-      "topic": "AI overview",
-      "summary": "Suno has introduced image and video generation in its latest effort to expand beyond being an AI music platform. The new feature,\ncalled \"Visuals,\"\nallows users to turn Suno songs into AI-generated video clips that automatically lipsync to lyrics, or make images via prompt descriptions that can be used as thumbnails and album artwork."
-    },
-    {
-      "id": "0443a0c6c8ceb7b93dc594a7",
-      "title": "This smell startup says its AI nose is as good as a human’s",
-      "url": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-18T10:20:30+00:00",
-      "topic": "Models & research",
-      "summary": "But not everyone is convinced by the technology or the company’s big claims. Avery Gilbert, a smell scientist and author of\nWhat the Nose Knows\n, has been sharply critical of Osmo on his\nSubstack\n, arguing that some of its marketing claims are undocumented, and that its patent filings still rely on human sensory panels and perfumers, rather than AI."
-    },
-    {
-      "id": "d34ce25785fdf87b116dcefd",
-      "title": "Satya Nadella says he’s AGI-pilled now",
-      "url": "https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now",
-      "source": "The Verge",
-      "published": "2026-11-17T23:41:18+00:00",
-      "topic": "Models & research",
-      "summary": "Microsoft CEO Satya Nadella onstage at Microsoft Ignite. | Image: Microsoft / YouTube\nMicrosoft CEO Satya Nadella says he's AGI-pilled, at least when it comes to how AI might make startling changes to the structure of the economy and how politics might change because of it."
-    },
-    {
-      "id": "8339a30c8d70bc4c3f5ca833",
-      "title": "Nvidia says its open source AI strategy remains intact after Jensen Huang’s exit",
-      "url": "https://techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit/",
-      "source": "TechCrunch",
-      "published": "2026-11-17T23:04:35+00:00",
-      "topic": "Hardware",
-      "summary": "Nvidia's interim CEO reaffirmed its open source AI strategy and plans to acquire Hugging Face, despite Jensen Huang's sudden departure."
-    },
-    {
-      "id": "c55f92969fc4ef13b604f4b7",
-      "title": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
-      "url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/",
-      "source": "TechCrunch",
-      "published": "2026-11-17T22:29:05+00:00",
-      "topic": "AI overview",
-      "summary": "Amazon will own just under 15% of Anthropic after the IPO, with the option to go much higher. Google is a close second with holdings of nearly 14%."
-    },
-    {
-      "id": "782245fbd80625eb45b0dda4",
-      "title": "Not even Sam Altman is safe from AI deepfakes on Instagram",
-      "url": "https://www.theverge.com/news/1035957/meta-alexandr-wang-sam-altman-instagram-ai-deepfake",
-      "source": "The Verge",
-      "published": "2026-11-17T21:00:55+00:00",
-      "topic": "Products & tools",
-      "summary": "Open AI CEO Sam Altman does a television interview | Getty Images\nInstagram is filled with people posting deepfaked content - including, as of late, from one of Meta's most prominent executives. Earlier in November, Alexandr Wang, Meta's chief AI officer, shared a short clip to promote Muse, the company's consumer AI agent."
-    },
-    {
-      "id": "534361927951e2d99a3b21f1",
-      "title": "Google expands access to Gemini Tasks, which can help with calls, purchases",
-      "url": "https://techcrunch.com/2026/11/17/google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases/",
-      "source": "TechCrunch",
-      "published": "2026-11-17T19:02:20+00:00",
-      "topic": "Models & research",
-      "summary": "Gemini's Task mode can help users coordinate calls, log into websites, and even make purchases on the user's behalf."
-    },
-    {
-      "id": "20774146b79ca781277a1055",
-      "title": "Google’s Spark AI agent becomes ‘Tasks’ — and now it’s free",
-      "url": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free",
-      "source": "The Verge",
-      "published": "2026-11-17T18:58:01+00:00",
-      "topic": "Models & research",
-      "summary": "You can now switch from the “Chat” toggle to “Tasks.” | Image: Google\nGoogle is rebranding its Spark AI agent\nas \"Tasks\"\nand making it free to use. The\nfeature, which is powered\nby Google's new Gemini 4 Hydrogen AI model, can do things like create meal plans, manage your calendar, and dig through your emails to find recurring expenses you might not need."
-    },
-    {
-      "id": "f6980f92e029130a7b2cffb5",
-      "title": "Google to keep Gemini chats for 2 months, up from 72 hours, even with history off",
-      "url": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/",
-      "source": "TechCrunch",
-      "published": "2026-11-17T18:48:23+00:00",
-      "topic": "Models & research",
-      "summary": "Google's Gemini update extending chat retention will roll out globally over the coming weeks."
-    },
-    {
-      "id": "837c136c3245c58a015e7355",
-      "title": "Pedestal AI raises $4.7 million to agentify the supply chain",
-      "url": "https://techcrunch.com/2026/11/17/pedestal-ai-raises-4-7-million-to-agentify-the-supply-chain/",
-      "source": "TechCrunch",
-      "published": "2026-11-17T18:04:16+00:00",
-      "topic": "Business",
-      "summary": "The company uses agentic AI to make supply chains faster and more reliable."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-16T07:18:02.063366+00:00",
+      "checked": "2026-12-16T20:10:30.351025+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-16T07:18:02.063366+00:00",
+      "checked": "2026-12-16T20:10:30.351025+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-16T07:18:02.063366+00:00",
+      "checked": "2026-12-16T20:10:30.351025+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-16T07:18:02.063366+00:00"
+  "updated": "2026-12-16T20:10:30.351025+00:00"
 }
