@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "cde4124590239b2ed0556b1d",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T01:09:22+00:00",
+      "topic": "Products & tools",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
+    },
+    {
+      "id": "7fbfe78b4ab79ceb5b32dc2e",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T00:21:58+00:00",
+      "topic": "Policy & safety",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices."
+    },
+    {
+      "id": "fbae1bb278ce51c48b0b8126",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "source": "TechCrunch",
+      "published": "2026-12-16T20:48:54+00:00",
+      "topic": "Policy & safety",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
+    },
+    {
+      "id": "0ad3c50397eced3159720662",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "source": "TechCrunch",
+      "published": "2026-12-16T20:38:07+00:00",
+      "topic": "Products & tools",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
+    },
+    {
       "id": "a34afa437a6d9b46b67b3858",
       "title": "You can talk to Muse on Meta’s AI smart glasses now",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
@@ -2663,60 +2699,24 @@
       "published": "2026-11-18T17:32:10+00:00",
       "topic": "Products & tools",
       "summary": "Citi is the latest major financial institution to put the breaks on personal finance AI agents."
-    },
-    {
-      "id": "d83fee4011ac317b0a62c64c",
-      "title": "Sam Altman warns against a future where AI, not humans, calls the shots",
-      "url": "https://techcrunch.com/2026/11/18/sam-altman-warns-against-a-future-where-ai-not-humans-calls-the-shots/",
-      "source": "TechCrunch",
-      "published": "2026-11-18T16:59:00+00:00",
-      "topic": "Models & research",
-      "summary": "Sam Altman and Greg Brockman pushed back against Silicon Valley's growing debate over an AI takeover, while acknowledging the challenges of keeping advanced models under human control."
-    },
-    {
-      "id": "eaeb1e564c509a5a9ad387a4",
-      "title": "OpenAI CEO Sam Altman says it’s ‘hard to imagine the AI industry without Jensen’",
-      "url": "https://techcrunch.com/2026/11/18/openai-ceo-sam-altman-says-its-hard-to-imagine-the-ai-industry-without-jensen/",
-      "source": "TechCrunch",
-      "published": "2026-11-18T16:14:09+00:00",
-      "topic": "Hardware",
-      "summary": "Nvidia founder and former CEO Jensen Huang stepped down last week amid several scandals, including an affair with an alleged Chinese spy."
-    },
-    {
-      "id": "4270e297502a029b32d7c31b",
-      "title": "Remember the frontier AI pause? Chip companies don’t either",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models",
-      "source": "The Verge",
-      "published": "2026-11-18T15:44:02+00:00",
-      "topic": "Hardware",
-      "summary": "Nvidia began shipping its most advanced AI computing system, the Vera Rubin NVL72, calling it the “fastest product ramp in the company’s history.” | Image: Nvidia\nThis summer, OpenAI\npaused its largest planned frontier training run\nafter its AI agents\naccidentally hacked Hugging Face\nand early evidence suggested that its next model could independently find…"
-    },
-    {
-      "id": "76a160b2736ec6d054a32164",
-      "title": "The AI Hype Index: AI is everywhere",
-      "url": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-18T14:42:44+00:00",
-      "topic": "AI overview",
-      "summary": "You go to the movies and see\nSam Altman\nbeing played with nauseating intensity by Andrew Garfield, and go back home to find that Elon Musk has released a\nGrok-fied version of\nThe Odyssey\n. You try to watch it, but it feels like a long, unskippable mobile ad."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-16T20:10:30.351025+00:00",
+      "checked": "2026-12-17T03:03:16.848729+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-16T20:10:30.351025+00:00",
+      "checked": "2026-12-17T03:03:16.848729+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-16T20:10:30.351025+00:00",
+      "checked": "2026-12-17T03:03:16.848729+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-16T20:10:30.351025+00:00"
+  "updated": "2026-12-17T03:03:16.848729+00:00"
 }
