@@ -1,6 +1,78 @@
 {
   "articles": [
     {
+      "id": "5b22c120811876226d9e1e6f",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source": "The Verge",
+      "published": "2026-12-17T18:53:08+00:00",
+      "topic": "Models & research",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe."
+    },
+    {
+      "id": "a7698175fa0aa77818f3f35c",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T18:29:37+00:00",
+      "topic": "Models & research",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+    },
+    {
+      "id": "26bf876358f1e7adae816e23",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "source": "The Verge",
+      "published": "2026-12-17T18:12:25+00:00",
+      "topic": "Models & research",
+      "summary": "A new\nquick write beta feature\nin the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard…"
+    },
+    {
+      "id": "e5f0b4156fa3d4def0af07cd",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T18:09:35+00:00",
+      "topic": "Products & tools",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
+    },
+    {
+      "id": "0cdb6ac63772f77f75a71661",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T18:00:08+00:00",
+      "topic": "Models & research",
+      "summary": "Claude can also now live translate a conversation with another person"
+    },
+    {
+      "id": "aa3ea7c82288f40e24433991",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T17:42:57+00:00",
+      "topic": "Hardware",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
+    },
+    {
+      "id": "a12bc9dd0fdde736c93cae2f",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T15:21:16+00:00",
+      "topic": "Products & tools",
+      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
+    },
+    {
+      "id": "5fecc9d7a6dd8665369bab59",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "source": "The Verge",
+      "published": "2026-12-17T15:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group."
+    },
+    {
       "id": "40dbfac25aab41f7b3a42e2a",
       "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
       "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
@@ -2627,96 +2699,24 @@
       "published": "2026-11-19T00:42:56+00:00",
       "topic": "AI overview",
       "summary": "Microsoft CEO Satya Nadella explained why he offered buyouts to 60,000 of his employees in October, essentially urging them to voluntarily quit, rather than reducing the workforce via another massive layoff. The short answer is AI, but not in the way you might expect."
-    },
-    {
-      "id": "afb1f8fc849417dafc40566f",
-      "title": "Amidst fears of AI cyberattacks, Satya Nadella says lots of critical infrastructure is ‘unpatchable’",
-      "url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/",
-      "source": "TechCrunch",
-      "published": "2026-11-18T23:45:00+00:00",
-      "topic": "AI overview",
-      "summary": "The Microsoft CEO downplayed the recent Outlook outage while noting that AI was causing both opportunities and new challenges for securing much of the connected world."
-    },
-    {
-      "id": "d8ba4398191c3d4681c92784",
-      "title": "The nation’s largest school districts consider ditching Google Search",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google",
-      "source": "The Verge",
-      "published": "2026-11-18T23:18:35+00:00",
-      "topic": "Models & research",
-      "summary": "New York, Los Angeles, and Chicago schools are considering Google alternatives after the company said it will disable Search for schools that opt out of its AI features, according to\nThe New York Times\n. Starting next year, schools will not have the option to disable Gemini-powered features without also disabling Search."
-    },
-    {
-      "id": "49ff21afd78ef9de5ec7b048",
-      "title": "Satya Nadella predicts AI agents will reshuffle the economics of the web",
-      "url": "https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/",
-      "source": "TechCrunch",
-      "published": "2026-11-18T22:58:11+00:00",
-      "topic": "Products & tools",
-      "summary": "Microsoft's CEO says AI agents could disrupt advertising-driven business models, forcing companies like Amazon to rethink how they compete for customers."
-    },
-    {
-      "id": "aed3ea0dfc61854d1cd692e6",
-      "title": "Anthropic prices IPO at $83 a share, above projected range",
-      "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
-      "source": "TechCrunch",
-      "published": "2026-11-18T22:11:15+00:00",
-      "topic": "AI overview",
-      "summary": "The long-awaited IPO reportedly values the company at $1.5 trillion on a fully diluted basis."
-    },
-    {
-      "id": "734339654a32d098c3aef7f5",
-      "title": "Palmer Luckey warns AI-powered cyberattacks are outpacing defenses: ‘It’s time to start running’",
-      "url": "https://techcrunch.com/2026/11/18/palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-its-time-to-start-running/",
-      "source": "TechCrunch",
-      "published": "2026-11-18T21:34:13+00:00",
-      "topic": "AI overview",
-      "summary": "The Anduril co-founder says outdated technology is leaving systems vulnerable to a new wave of AI-enabled attacks."
-    },
-    {
-      "id": "53453b71f99b11c73bbdda07",
-      "title": "Snapchat now lets developers build AR Lenses with AI assistants like Claude Code and Cursor",
-      "url": "https://techcrunch.com/2026/11/18/snapchat-now-lets-developers-build-ar-lenses-with-ai-coding-assistants-like-claude-code-and-cursor/",
-      "source": "TechCrunch",
-      "published": "2026-11-18T19:56:39+00:00",
-      "topic": "Products & tools",
-      "summary": "Lens creators can describe the Lens they want in plain language, and their AI assistant handles the process from start to finish, Snapchat says."
-    },
-    {
-      "id": "d023ba6fde32bc2f03d6e165",
-      "title": "Trump’s latest land grab is an AI hub in the Philippines",
-      "url": "https://www.theverge.com/policy/1036749/trump-ai-chip-data-center-us-philippines-pax-silica",
-      "source": "The Verge",
-      "published": "2026-11-18T19:40:36+00:00",
-      "topic": "AI overview",
-      "summary": "President Donald Trump was greeted by no less than five beauty queens when he landed in the Philippines on Tuesday,\naccording to local news outlet\nRappler\n. As he\nstepped onto the tarmac\n, a child handed him small US and Philippine flags."
-    },
-    {
-      "id": "7132415e461f71d944225970",
-      "title": "What is Nvidia without AI’s sugar daddy in charge?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1036776/nvidia-earnings-kress-jensen-huang-petition",
-      "source": "The Verge",
-      "published": "2026-11-18T18:34:15+00:00",
-      "topic": "Hardware",
-      "summary": "If the glorious AI revolution rests entirely on the well-being of one man, AI is perhaps not as robust a technology as I had previously been led to believe. Nonetheless, chunks of Silicon Valley are now insisting he is indispensable."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-17T13:59:58.065059+00:00",
+      "checked": "2026-12-17T19:33:22.609301+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-17T13:59:58.065059+00:00",
+      "checked": "2026-12-17T19:33:22.609301+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-17T13:59:58.065059+00:00",
+      "checked": "2026-12-17T19:33:22.609301+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-17T13:59:58.065059+00:00"
+  "updated": "2026-12-17T19:33:22.609301+00:00"
 }
