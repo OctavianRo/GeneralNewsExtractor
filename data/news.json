@@ -1,13 +1,31 @@
 {
   "articles": [
     {
+      "id": "5600f3c41c060f453b48dd31",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch",
+      "published": "2026-12-18T22:19:44+00:00",
+      "topic": "AI overview",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+    },
+    {
+      "id": "f7a0e2eee2b39cf8f707fb7a",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch",
+      "published": "2026-12-18T20:48:26+00:00",
+      "topic": "Models & research",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
+    },
+    {
       "id": "89e5ed66400dbe232190aa39",
       "title": "OpenAI adds live video chat to ChatGPT",
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "source": "TechCrunch",
       "published": "2026-12-18T16:00:00+00:00",
-      "topic": "Models & research",
-      "summary": "The feature is powered by a new model called GPT-Live-1.2"
+      "topic": "Products & tools",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
     },
     {
       "id": "7d4d9ecdf3e686847ec4d8d3",
@@ -34,7 +52,7 @@
       "source": "TechCrunch",
       "published": "2026-12-18T01:32:25+00:00",
       "topic": "Models & research",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
     },
     {
       "id": "5b22c120811876226d9e1e6f",
@@ -47,7 +65,7 @@
     },
     {
       "id": "a7698175fa0aa77818f3f35c",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "source": "TechCrunch",
       "published": "2026-12-17T18:29:37+00:00",
@@ -2681,42 +2699,24 @@
       "published": "2026-11-19T16:19:41+00:00",
       "topic": "AI overview",
       "summary": "In his Nasdaq opening bell speech, Dario Amodei reiterated Anthropic's commitment to pacing AI development, regardless of business or political pressure."
-    },
-    {
-      "id": "9f19183b29edeb233bebaa52",
-      "title": "ChatGPT can transcribe as you speak now with Live Dictation",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1037634/openai-chatgpt-live-dictation",
-      "source": "The Verge",
-      "published": "2026-11-19T15:16:45+00:00",
-      "topic": "Products & tools",
-      "summary": "ChatGPT can receive audio prompts from your microphone faster now with a\nLive Dictation feature\nthat transcribes as you speak, rather than waiting until you finish recording. It's\nrolling out now\nglobally on all ChatGPT plans on the web, desktop app, and iOS and Android apps."
-    },
-    {
-      "id": "ddb4b8e8befa63e4944ce484",
-      "title": "Anthropic’s IPO puts AI’s circular financing boom to the test",
-      "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
-      "source": "TechCrunch",
-      "published": "2026-11-19T14:54:39+00:00",
-      "topic": "AI overview",
-      "summary": "Anthropic faces enormous compute commitments as it goes public, but its biggest infrastructure partners, including Amazon and Google, could continue profiting from AI even if Anthropic loses its lead."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-18T16:37:43.478662+00:00",
+      "checked": "2026-12-18T22:39:22.766256+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-18T16:37:43.478662+00:00",
+      "checked": "2026-12-18T22:39:22.766256+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-18T16:37:43.478662+00:00",
+      "checked": "2026-12-18T22:39:22.766256+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-18T16:37:43.478662+00:00"
+  "updated": "2026-12-18T22:39:22.766256+00:00"
 }
