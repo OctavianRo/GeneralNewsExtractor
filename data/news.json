@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "9f85da13e9371d8e1530c39d",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge",
+      "published": "2026-12-18T02:01:55+00:00",
+      "topic": "Hardware",
+      "summary": "The Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules\nCongress just passed\nto prevent data centers from raising residents' utility bills."
+    },
+    {
       "id": "7746de6878ba81a6a938a06e",
       "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-19T13:00:00+00:00",
       "topic": "AI overview",
       "summary": "Siri Recap can be turned on or off manually from the wrist. Was it worth it?"
-    },
-    {
-      "id": "c263b280fabbf4887d0f127a",
-      "title": "Canva adds an AI ‘off’ button",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button",
-      "source": "The Verge",
-      "published": "2026-11-19T12:30:00+00:00",
-      "topic": "Products & tools",
-      "summary": "This toggle doesn't turn off\nevery\nAI-powered feature on Canva, however. That includes Canva's background remover and its Magic Grab tool, which lets you select an object in an image and move it somewhere else."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-18T01:58:03.434896+00:00",
+      "checked": "2026-12-18T09:14:12.463363+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-18T01:58:03.434896+00:00",
+      "checked": "2026-12-18T09:14:12.463363+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-18T01:58:03.434896+00:00",
+      "checked": "2026-12-18T09:14:12.463363+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-18T01:58:03.434896+00:00"
+  "updated": "2026-12-18T09:14:12.463363+00:00"
 }
