@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "7746de6878ba81a6a938a06e",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "published": "2026-12-18T01:32:25+00:00",
+      "topic": "Models & research",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
+    },
+    {
       "id": "5b22c120811876226d9e1e6f",
       "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-19T12:30:00+00:00",
       "topic": "Products & tools",
       "summary": "This toggle doesn't turn off\nevery\nAI-powered feature on Canva, however. That includes Canva's background remover and its Magic Grab tool, which lets you select an object in an image and move it somewhere else."
-    },
-    {
-      "id": "108d95f376814446edb6b674",
-      "title": "Microsoft CEO Satya Nadella explains why he asked 60K employees to quit",
-      "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
-      "source": "TechCrunch",
-      "published": "2026-11-19T00:42:56+00:00",
-      "topic": "AI overview",
-      "summary": "Microsoft CEO Satya Nadella explained why he offered buyouts to 60,000 of his employees in October, essentially urging them to voluntarily quit, rather than reducing the workforce via another massive layoff. The short answer is AI, but not in the way you might expect."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-17T19:33:22.609301+00:00",
+      "checked": "2026-12-18T01:58:03.434896+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-17T19:33:22.609301+00:00",
+      "checked": "2026-12-18T01:58:03.434896+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-17T19:33:22.609301+00:00",
+      "checked": "2026-12-18T01:58:03.434896+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-17T19:33:22.609301+00:00"
+  "updated": "2026-12-18T01:58:03.434896+00:00"
 }
