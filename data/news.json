@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "eea2e5520836a5ecc388f611",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "published": "2026-12-19T20:43:28+00:00",
+      "topic": "Products & tools",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+    },
+    {
+      "id": "dee0a60b25195ed253e2c212",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "published": "2026-12-19T20:05:57+00:00",
+      "topic": "Models & research",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+    },
+    {
       "id": "a077186f78fc98deaefc17c8",
       "title": "The year AI got better, and the backlash got worse",
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
@@ -2681,42 +2699,24 @@
       "published": "2026-11-19T20:18:49+00:00",
       "topic": "Hardware",
       "summary": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure."
-    },
-    {
-      "id": "c363e4ee1aa6f6ac6b578005",
-      "title": "Google is putting AI chats right on the homepage",
-      "url": "https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats",
-      "source": "The Verge",
-      "published": "2026-11-19T20:05:06+00:00",
-      "topic": "AI overview",
-      "summary": "Google is updating its homepage to include AI searches. In\na post on X\n, Google's vice president of product, Robby Stein, shows how you can now open a collapsible sidebar to view and continue your AI chats."
-    },
-    {
-      "id": "0027e4a1d292e51621fcf4db",
-      "title": "Anthropic’s IPO could deliver $156B to charity",
-      "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
-      "source": "TechCrunch",
-      "published": "2026-11-19T19:10:45+00:00",
-      "topic": "Business",
-      "summary": "At a stock price of $95, the frontier lab's Public Benefit Foundation, its employee donations, and the company's match tot up to $156 billion."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-19T15:42:44.072887+00:00",
+      "checked": "2026-12-19T21:54:51.794607+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-19T15:42:44.072887+00:00",
+      "checked": "2026-12-19T21:54:51.794607+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-19T15:42:44.072887+00:00",
+      "checked": "2026-12-19T21:54:51.794607+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-19T15:42:44.072887+00:00"
+  "updated": "2026-12-19T21:54:51.794607+00:00"
 }
