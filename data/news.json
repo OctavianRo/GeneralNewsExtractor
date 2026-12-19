@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "a077186f78fc98deaefc17c8",
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "published": "2026-12-19T15:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Today,\nVerge\nsenior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover."
+    },
+    {
+      "id": "b17f2fbfd07a386d2c3c70bd",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge",
+      "published": "2026-12-19T14:00:00+00:00",
+      "topic": "AI overview",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI\n, which had\nthe biggest launch of any video game ever in the US\n, is a huge technical achievement, but also one filled with\ncarefully crafted details\nthat make it feel as if a human designer anticipated your every…"
+    },
+    {
+      "id": "b90502634573b200514b604e",
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge",
+      "published": "2026-12-19T13:00:00+00:00",
+      "topic": "AI overview",
+      "summary": "This week, I've been reading about\nMira Murati\nand\nAI computers\nand\nprofessional stone skimmers\n, watching Gary Gulman's excellent new\nstand-up special\n, becoming surprisingly emotional at\nan XKCD comic\n, turning my Xteink reader into an MP3 player with\nCrossfade\n, listening to ProPublica's excellent\nPaper Trail\npodcast, wondering how in the world to…"
+    },
+    {
       "id": "d28fc1877bc1c49fc87a1a37",
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -2672,51 +2699,24 @@
       "published": "2026-11-19T19:10:45+00:00",
       "topic": "Business",
       "summary": "At a stock price of $95, the frontier lab's Public Benefit Foundation, its employee donations, and the company's match tot up to $156 billion."
-    },
-    {
-      "id": "534016fa5cae687038b39210",
-      "title": "Gemini on Mac can now use your computer",
-      "url": "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use",
-      "source": "The Verge",
-      "published": "2026-11-19T18:21:13+00:00",
-      "topic": "Models & research",
-      "summary": "Google's Gemini app for macOS now has computer use, meaning it can help you \"get multi-step tasks done across your local files, desktop apps, and the web,\"\nthe company says\n. Google suggests the feature might be useful for things like speeding up workflows, filling in forms, making presentations, and listing items for sale."
-    },
-    {
-      "id": "3a850c903b02169f2b985d19",
-      "title": "Google gives Gemini the ability to use your Mac for you",
-      "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
-      "source": "TechCrunch",
-      "published": "2026-11-19T18:09:11+00:00",
-      "topic": "Models & research",
-      "summary": "Google's latest update to Gemini brings an AI agent to the Mac that can organize files, fill out forms, and tackle multistep workflows."
-    },
-    {
-      "id": "ee20d352f0da08b76e7e3c02",
-      "title": "Meta’s AI agent Muse is mixing up conversations and could be exposing private data, report says",
-      "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
-      "source": "TechCrunch",
-      "published": "2026-11-19T17:38:40+00:00",
-      "topic": "Products & tools",
-      "summary": "In some of these instances, employees said Muse surfaced messages about childcare requests they never made, career advice they never asked for, product orders they never placed, and bank account balances that didn't belong to them."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-19T08:56:33.871429+00:00",
+      "checked": "2026-12-19T15:42:44.072887+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-19T08:56:33.871429+00:00",
+      "checked": "2026-12-19T15:42:44.072887+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-19T08:56:33.871429+00:00",
+      "checked": "2026-12-19T15:42:44.072887+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-19T08:56:33.871429+00:00"
+  "updated": "2026-12-19T15:42:44.072887+00:00"
 }
