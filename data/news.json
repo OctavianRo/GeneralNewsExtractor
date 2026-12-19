@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "d28fc1877bc1c49fc87a1a37",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch",
+      "published": "2026-12-18T23:43:27+00:00",
+      "topic": "AI overview",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+    },
+    {
+      "id": "a6e5a764e5dc6f4a235d5d4d",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge",
+      "published": "2026-12-18T23:04:08+00:00",
+      "topic": "Products & tools",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows,\nOpenAI announced today\n. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per…"
+    },
+    {
+      "id": "459b9f1e320ff2ad340c5eb6",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source": "The Verge",
+      "published": "2026-12-18T22:37:33+00:00",
+      "topic": "Business",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a\npolicy statement\nabout these \"reverse acquihires\" saying that the deals still need to be reported as required by…"
+    },
+    {
       "id": "5600f3c41c060f453b48dd31",
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
       "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
@@ -97,7 +124,7 @@
       "source": "TechCrunch",
       "published": "2026-12-17T18:00:08+00:00",
       "topic": "Models & research",
-      "summary": "Claude can also now live translate a conversation with another person"
+      "summary": "Claude can also now live translate a conversation with another person."
     },
     {
       "id": "aa3ea7c82288f40e24433991",
@@ -2672,51 +2699,24 @@
       "published": "2026-11-19T17:38:40+00:00",
       "topic": "Products & tools",
       "summary": "In some of these instances, employees said Muse surfaced messages about childcare requests they never made, career advice they never asked for, product orders they never placed, and bank account balances that didn't belong to them."
-    },
-    {
-      "id": "c12b546d5a71cb458f54fcb8",
-      "title": "Anthropic hits Nasdaq exchanges at $111, 33% above IPO price",
-      "url": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
-      "source": "TechCrunch",
-      "published": "2026-11-19T16:59:23+00:00",
-      "topic": "Business",
-      "summary": "Anthropic's IPO price was set at $83, representing more than $80 billion in new capital raised."
-    },
-    {
-      "id": "294f494c3d9f12c9110786f2",
-      "title": "Anthropic starts trading on Wall Street",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq",
-      "source": "The Verge",
-      "published": "2026-11-19T16:52:01+00:00",
-      "topic": "Business",
-      "summary": "Anthropic CEO Dario Amodei speaks at the Nasdaq ahead of his company’s public debut. | Photo: Michael Nagle / Bloomberg via Getty Images\nAnthropic has officially gone public."
-    },
-    {
-      "id": "d708a4dbf97db5f26e869833",
-      "title": "At Nasdaq opening bell, Anthropic CEO recommits to pacing AI development",
-      "url": "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/",
-      "source": "TechCrunch",
-      "published": "2026-11-19T16:19:41+00:00",
-      "topic": "AI overview",
-      "summary": "In his Nasdaq opening bell speech, Dario Amodei reiterated Anthropic's commitment to pacing AI development, regardless of business or political pressure."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-18T22:39:22.766256+00:00",
+      "checked": "2026-12-19T01:55:23.108332+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-18T22:39:22.766256+00:00",
+      "checked": "2026-12-19T01:55:23.108332+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-18T22:39:22.766256+00:00",
+      "checked": "2026-12-19T01:55:23.108332+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-18T22:39:22.766256+00:00"
+  "updated": "2026-12-19T01:55:23.108332+00:00"
 }
