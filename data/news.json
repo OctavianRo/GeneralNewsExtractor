@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "3c8ab643b440952f2cf5b969",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch",
+      "published": "2026-12-20T21:48:42+00:00",
+      "topic": "AI overview",
+      "summary": "\"If it replaces human creativity, then there's a problem.\""
+    },
+    {
+      "id": "3856b089fcb2acaaa86d0d2c",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch",
+      "published": "2026-12-20T17:26:34+00:00",
+      "topic": "AI overview",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
+    },
+    {
+      "id": "e31198c1f048eeac30e9683c",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch",
+      "published": "2026-12-20T16:10:00+00:00",
+      "topic": "AI overview",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+    },
+    {
       "id": "8eb530568dbecf8eab5cd348",
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
@@ -2672,51 +2699,24 @@
       "published": "2026-11-19T21:59:35+00:00",
       "topic": "Hardware",
       "summary": "By Thursday, the company's\nstock price\nwas hovering at around $150 per share, a nearly 40 percent drop from its all-time high on October 6th, and wiping out a brief post-earnings pop on Tuesday night. Meanwhile, Wall Street was paying up for one of Nvidia's biggest customers as Anthropic made its Nasdaq debut at $111.50 per share - 34 percent higher than…"
-    },
-    {
-      "id": "094a4dd2aa9bf45ff9eca9b6",
-      "title": "Meta’s new Muse Charm device may cost $300",
-      "url": "https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300/",
-      "source": "TechCrunch",
-      "published": "2026-11-19T21:58:06+00:00",
-      "topic": "AI overview",
-      "summary": "Meta hasn't denied the reporting from The Information, saying only that it will \"have more to share soon\" about its upcoming AI wearable."
-    },
-    {
-      "id": "80283102200146719cd0e93f",
-      "title": "These tech outages are giving Y2K, AI agent style",
-      "url": "https://techcrunch.com/2026/11/19/these-tech-outages-are-giving-y2k-ai-agent-style/",
-      "source": "TechCrunch",
-      "published": "2026-11-19T21:42:31+00:00",
-      "topic": "Products & tools",
-      "summary": "Are the recent outages in the airline booking systems, banking platforms, and productivity platforms really a coincidence? There's actually likely something deeper going on, cybersecurity experts say."
-    },
-    {
-      "id": "b331a244d62b8fc868610466",
-      "title": "Meta’s Muse Charm might cost $300",
-      "url": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
-      "source": "The Verge",
-      "published": "2026-11-19T20:22:17+00:00",
-      "topic": "Products & tools",
-      "summary": "Meta is planning to price the Muse Charm, a little gadget with a screen that lets you chat with your Muse AI agent, at $300,\naccording to\nThe Information\n. CEO Mark Zuckerberg revealed the gadget\nearlier this year\nand said the company expected to ship the Charm \"in time for the holidays in December,\" but he didn't provide a price at the time."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-20T15:57:50.447205+00:00",
+      "checked": "2026-12-20T22:09:18.944526+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-20T15:57:50.447205+00:00",
+      "checked": "2026-12-20T22:09:18.944526+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-20T15:57:50.447205+00:00",
+      "checked": "2026-12-20T22:09:18.944526+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-20T15:57:50.447205+00:00"
+  "updated": "2026-12-20T22:09:18.944526+00:00"
 }
