@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "8eb530568dbecf8eab5cd348",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "published": "2026-12-20T11:59:15+00:00",
+      "topic": "AI overview",
+      "summary": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images\nOpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades."
+    },
+    {
       "id": "eea2e5520836a5ecc388f611",
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-19T20:22:17+00:00",
       "topic": "Products & tools",
       "summary": "Meta is planning to price the Muse Charm, a little gadget with a screen that lets you chat with your Muse AI agent, at $300,\naccording to\nThe Information\n. CEO Mark Zuckerberg revealed the gadget\nearlier this year\nand said the company expected to ship the Charm \"in time for the holidays in December,\" but he didn't provide a price at the time."
-    },
-    {
-      "id": "1fbaae0c3ffb18e8c78aacd8",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TechCrunch",
-      "published": "2026-11-19T20:18:49+00:00",
-      "topic": "Hardware",
-      "summary": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-20T09:03:30.141589+00:00",
+      "checked": "2026-12-20T15:57:50.447205+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-20T09:03:30.141589+00:00",
+      "checked": "2026-12-20T15:57:50.447205+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-20T09:03:30.141589+00:00",
+      "checked": "2026-12-20T15:57:50.447205+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-20T09:03:30.141589+00:00"
+  "updated": "2026-12-20T15:57:50.447205+00:00"
 }
