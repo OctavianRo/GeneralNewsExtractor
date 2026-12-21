@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "07e44abd1b4fe77c222568d8",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge",
+      "published": "2026-12-21T02:03:04+00:00",
+      "topic": "Models & research",
+      "summary": "Months after OpenAI\nrevamped security controls on testing AI models\nafter one of its projects hacked Hugging Face and others, the company\nsaid on Sunday evening\nthat another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up…"
+    },
+    {
       "id": "1502e7ab6d6947452fcf6f47",
       "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
       "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-20T00:43:50+00:00",
       "topic": "Business",
       "summary": "At the upgraded $83/share IPO price, Anthropic's seven founders each pocketed $280 million, while the company nabbed nearly $105 billion."
-    },
-    {
-      "id": "f8133dc16aac0ad50d902819",
-      "title": "Apple is hiring engineers to build its own AI agent",
-      "url": "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
-      "source": "The Verge",
-      "published": "2026-11-19T22:31:41+00:00",
-      "topic": "Products & tools",
-      "summary": "Apple is working on its own AI agent that can perform a range of tasks for you, including browsing the web, working across apps, writing code, and calling services. That's according to\na now-removed\njob listing\nspotted\nby\nBloomberg\n, which said Apple is looking for an engineer to lead the creation of an agentic AI assistant."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-21T01:52:15.287920+00:00",
+      "checked": "2026-12-21T10:10:55.006859+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-21T01:52:15.287920+00:00",
+      "checked": "2026-12-21T10:10:55.006859+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-21T01:52:15.287920+00:00",
+      "checked": "2026-12-21T10:10:55.006859+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-21T01:52:15.287920+00:00"
+  "updated": "2026-12-21T10:10:55.006859+00:00"
 }
