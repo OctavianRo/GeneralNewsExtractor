@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "1502e7ab6d6947452fcf6f47",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch",
+      "published": "2026-12-21T01:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+    },
+    {
       "id": "3c8ab643b440952f2cf5b969",
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
       "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-19T22:31:41+00:00",
       "topic": "Products & tools",
       "summary": "Apple is working on its own AI agent that can perform a range of tasks for you, including browsing the web, working across apps, writing code, and calling services. That's according to\na now-removed\njob listing\nspotted\nby\nBloomberg\n, which said Apple is looking for an engineer to lead the creation of an agentic AI assistant."
-    },
-    {
-      "id": "a16a060150c59a522d90c6f4",
-      "title": "A brief history of Nvidia’s recent stock fluctuations",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1038063/nvidia-stock-market-price-earnings",
-      "source": "The Verge",
-      "published": "2026-11-19T21:59:35+00:00",
-      "topic": "Hardware",
-      "summary": "By Thursday, the company's\nstock price\nwas hovering at around $150 per share, a nearly 40 percent drop from its all-time high on October 6th, and wiping out a brief post-earnings pop on Tuesday night. Meanwhile, Wall Street was paying up for one of Nvidia's biggest customers as Anthropic made its Nasdaq debut at $111.50 per share - 34 percent higher than…"
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-20T22:09:18.944526+00:00",
+      "checked": "2026-12-21T01:52:15.287920+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-20T22:09:18.944526+00:00",
+      "checked": "2026-12-21T01:52:15.287920+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-20T22:09:18.944526+00:00",
+      "checked": "2026-12-21T01:52:15.287920+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-20T22:09:18.944526+00:00"
+  "updated": "2026-12-21T01:52:15.287920+00:00"
 }
