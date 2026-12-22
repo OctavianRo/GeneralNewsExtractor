@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "fd11a2c641581e401db4cd12",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "TechCrunch",
+      "published": "2026-12-22T13:33:18+00:00",
+      "topic": "Products & tools",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
+    },
+    {
+      "id": "2167129a8f63685250a0d3a3",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge",
+      "published": "2026-12-22T13:27:18+00:00",
+      "topic": "AI overview",
+      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by\nSearch Engine Roundtable\n, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through…"
+    },
+    {
+      "id": "2889e1671b08483a39bd2288",
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-22T10:00:00+00:00",
+      "topic": "AI overview",
+      "summary": "There was just one wrinkle: No one could figure out why they worked. The math was impeccable, but no concept in physics could explain them."
+    },
+    {
       "id": "aa140ca0ac26bc4af93f69b1",
       "title": "Nvidia scandal propels Congress to crack down on chip exports",
       "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
@@ -2672,51 +2699,24 @@
       "published": "2026-11-23T17:14:23+00:00",
       "topic": "Hardware",
       "summary": "Amazon is acquiring Decart’s AI optimization technology and research team in a reported $7.5 billion deal."
-    },
-    {
-      "id": "10ed8c9647ecbbfb2cb00dc0",
-      "title": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
-      "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-      "source": "TechCrunch",
-      "published": "2026-11-23T14:43:03+00:00",
-      "topic": "Business",
-      "summary": "Enterprise customer experience company Sierra, co-founded by former Salesforce co-CEO Bret Taylor, said on Monday that it has raised $1.75 billion in a Series F round."
-    },
-    {
-      "id": "599ec3a9c12f02c6cc12b631",
-      "title": "Meta Muse can do your Black Friday shopping at Walmart",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
-      "source": "The Verge",
-      "published": "2026-11-23T11:00:00+00:00",
-      "topic": "Products & tools",
-      "summary": "Muse can find Walmart’s Black Friday deals so that you don’t have to. | Image: Walmart\nWalmart will let Meta's Muse shop on its website on your behalf, allowing the AI agent to find and purchase Black Friday deals."
-    },
-    {
-      "id": "04e5e033b7998e4feb3c5278",
-      "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
-      "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-      "source": "TechCrunch",
-      "published": "2026-11-23T01:25:53+00:00",
-      "topic": "Business",
-      "summary": "Three significant backers share what gave them conviction to bet billions on Anthropic."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-22T03:42:26.712921+00:00",
+      "checked": "2026-12-22T14:49:41.149598+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-22T03:42:26.712921+00:00",
+      "checked": "2026-12-22T14:49:41.149598+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-22T03:42:26.712921+00:00",
+      "checked": "2026-12-22T14:49:41.149598+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-22T03:42:26.712921+00:00"
+  "updated": "2026-12-22T14:49:41.149598+00:00"
 }
