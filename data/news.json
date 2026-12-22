@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "aa140ca0ac26bc4af93f69b1",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "source": "The Verge",
+      "published": "2026-12-21T23:05:26+00:00",
+      "topic": "Hardware",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to\nsend a package\nthat includes\nthe AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president."
+    },
+    {
+      "id": "d6a857fefe9d04c76ddcd1bc",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch",
+      "published": "2026-12-21T21:55:48+00:00",
+      "topic": "AI overview",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+    },
+    {
+      "id": "66b63f25964e89ff2227512e",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch",
+      "published": "2026-12-21T21:35:40+00:00",
+      "topic": "Models & research",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+    },
+    {
+      "id": "8beb6d76e9cfa41a0f6d5489",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "source": "TechCrunch",
+      "published": "2026-12-21T20:14:47+00:00",
+      "topic": "AI overview",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
+    },
+    {
       "id": "6838d88b404768ba945fa5b9",
       "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
       "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
@@ -25,7 +61,7 @@
       "source": "The Verge",
       "published": "2026-12-21T19:00:00+00:00",
       "topic": "Models & research",
-      "summary": "Anthropic co-founder Sam McCandlish framed the decision in Friday's\nblog post\nas \"expanding safeguards on the use of Claude for AI research,\" starting with blocking research on pretraining (which is the earliest stage of developing large language models). He s …"
+      "summary": "Anthropic cofounder Sam McCandlish framed the decision in Friday's\nblog post\nas \"expanding safeguards on the use of Claude for AI research,\" starting with blocking research on pretraining (which is the earliest stage of developing large language models). He sa …"
     },
     {
       "id": "d750636f42c297e10119e297",
@@ -79,11 +115,11 @@
       "source": "TechCrunch",
       "published": "2026-12-21T14:52:36+00:00",
       "topic": "Products & tools",
-      "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop."
+      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop."
     },
     {
       "id": "5a897c624745392118bd0194",
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
       "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "source": "TechCrunch",
       "published": "2026-12-21T14:34:10+00:00",
@@ -160,7 +196,7 @@
       "source": "The Verge",
       "published": "2026-12-20T11:59:15+00:00",
       "topic": "AI overview",
-      "summary": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images\nOpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades."
+      "summary": "OpenAI CEO Sam Altman at the G20 leaders' banquet. | Photo: AFP via Getty Images\nOpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades."
     },
     {
       "id": "eea2e5520836a5ecc388f611",
@@ -2663,60 +2699,24 @@
       "published": "2026-11-23T01:25:53+00:00",
       "topic": "Business",
       "summary": "Three significant backers share what gave them conviction to bet billions on Anthropic."
-    },
-    {
-      "id": "90468db0d5a9c8d3332bd7b5",
-      "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-      "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-      "source": "TechCrunch",
-      "published": "2026-11-22T21:14:07+00:00",
-      "topic": "AI overview",
-      "summary": "To establish a speed limit on AI development, you need to agree on how to measure speed."
-    },
-    {
-      "id": "28c764e2cf8a36efd027dea0",
-      "title": "Binding of Isaac developer removes AI music from Repentance Plus",
-      "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-      "source": "The Verge",
-      "published": "2026-11-22T17:25:20+00:00",
-      "topic": "AI overview",
-      "summary": "The\nBinding of Isaac: Repentance Plus\nhas spent the last few days getting\nreview-bombed on Steam\nafter it was discovered that a particular segment of the game\nused AI music\n. Reddit user\nShweetsStuff\ndiscovered the songs used during a\nGrand Theft Auto\n-themed section."
-    },
-    {
-      "id": "e8029993afd719ae83793ee1",
-      "title": "The vibe-coding revolution is coming to all the gadgets",
-      "url": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
-      "source": "The Verge",
-      "published": "2026-11-22T13:00:00+00:00",
-      "topic": "Models & research",
-      "summary": "This is\nThe Stepback\n, a weekly newsletter breaking down one essential story from the tech world. For more on the vibe-hacking of everything,\nfollow David Pierce\n."
-    },
-    {
-      "id": "7289e21f33e265e97a89457e",
-      "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-      "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-      "source": "TechCrunch",
-      "published": "2026-11-21T21:37:10+00:00",
-      "topic": "Products & tools",
-      "summary": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-21T20:05:00.496626+00:00",
+      "checked": "2026-12-22T03:42:26.712921+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-21T20:05:00.496626+00:00",
+      "checked": "2026-12-22T03:42:26.712921+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-21T20:05:00.496626+00:00",
+      "checked": "2026-12-22T03:42:26.712921+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-21T20:05:00.496626+00:00"
+  "updated": "2026-12-22T03:42:26.712921+00:00"
 }
