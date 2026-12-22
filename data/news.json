@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "649f4c9ce0404bf60b01939b",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge",
+      "published": "2026-12-22T19:43:10+00:00",
+      "topic": "AI overview",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the\nlatest\nfield-rattling announcement came via…"
+    },
+    {
+      "id": "4f28525cabac4d26b0283162",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch",
+      "published": "2026-12-22T16:41:50+00:00",
+      "topic": "Products & tools",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+    },
+    {
+      "id": "83f1cdf14155f95e98bcea72",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch",
+      "published": "2026-12-22T15:45:15+00:00",
+      "topic": "Products & tools",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
+    },
+    {
+      "id": "9b477168eaddfa0822e2a0a3",
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source": "TechCrunch",
+      "published": "2026-12-22T15:00:00+00:00",
+      "topic": "AI overview",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption."
+    },
+    {
       "id": "fd11a2c641581e401db4cd12",
       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
       "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
@@ -2663,60 +2699,24 @@
       "published": "2026-11-23T19:14:46+00:00",
       "topic": "Models & research",
       "summary": "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is leveraging the wealth of user data that's already within its ecosystem"
-    },
-    {
-      "id": "f878ab62338f7472bd88c6d5",
-      "title": "Nothing’s upcoming Ear Note is a pair of earbuds with AI transcription",
-      "url": "https://www.theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording",
-      "source": "The Verge",
-      "published": "2026-11-23T19:04:52+00:00",
-      "topic": "AI overview",
-      "summary": "The report also says Nothing's\nrumored plans\nfor an AI smartwatch and smart glasses are delayed, while it will be \"pursuing a more aggressive smartphone release schedule next y …"
-    },
-    {
-      "id": "609c363594e6686756a72ee0",
-      "title": "Oregon and Virginia sue SpaceX over Grok’s porn deepfakes",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
-      "source": "The Verge",
-      "published": "2026-11-23T18:26:47+00:00",
-      "topic": "Policy & safety",
-      "summary": "In separate but similar lawsuits filed on Monday,\nOregon Attorney General Dan Rayfield\nand\nVirginia Attorney General Jay Jones\naccused SpaceX of violating state consumer protection laws by ignoring industry-standard safeguards and falsely promoting the safety of its X social media platform and Grok AI features. The\ncomplaint filed in Virginia\naccuses Musk…"
-    },
-    {
-      "id": "7c1b7fa479f1c733775525e1",
-      "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-23T17:36:08+00:00",
-      "topic": "Models & research",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\nsign up here\n."
-    },
-    {
-      "id": "9e07b8c2cf04bf6d98eb2694",
-      "title": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-      "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-      "source": "TechCrunch",
-      "published": "2026-11-23T17:14:23+00:00",
-      "topic": "Hardware",
-      "summary": "Amazon is acquiring Decart’s AI optimization technology and research team in a reported $7.5 billion deal."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-22T14:49:41.149598+00:00",
+      "checked": "2026-12-22T20:42:22.252755+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-22T14:49:41.149598+00:00",
+      "checked": "2026-12-22T20:42:22.252755+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-22T14:49:41.149598+00:00",
+      "checked": "2026-12-22T20:42:22.252755+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-22T14:49:41.149598+00:00"
+  "updated": "2026-12-22T20:42:22.252755+00:00"
 }
