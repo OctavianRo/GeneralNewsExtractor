@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "b3ec849ea60b66db5588fd65",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source": "The Verge",
+      "published": "2026-12-22T22:54:35+00:00",
+      "topic": "Policy & safety",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to\nsettle a lawsuit\nover its \"Expert Review\" AI feature that\nused the names of\nVerge\nstaff members\nand other experts without permission. Journalist Julia Angwin\nfiled the class-action lawsuit\nearlier this year, alleging Superhuman violated the privacy and publicity rights of…"
+    },
+    {
+      "id": "d65a5b447cc5d71c7cfca127",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch",
+      "published": "2026-12-22T21:13:30+00:00",
+      "topic": "Models & research",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+    },
+    {
+      "id": "5ba9d45ee51988b74181c73d",
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch",
+      "published": "2026-12-22T20:43:51+00:00",
+      "topic": "Products & tools",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
+    },
+    {
       "id": "649f4c9ce0404bf60b01939b",
       "title": "Mathematicians challenge OpenAI to show its receipts",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
@@ -2672,51 +2699,24 @@
       "published": "2026-11-23T21:09:37+00:00",
       "topic": "Hardware",
       "summary": "People protest outside the plenary ahead of the closing plenary session on the final day of the COP31 UNFCCC climate conference on November 20th in Antalya, Turkey. | Photo: Getty Images\nThe clean energy revolution hinges on electrifying the entire global economy just as power-hungry data centers are surging."
-    },
-    {
-      "id": "6545db87281ad58ecc44f71f",
-      "title": "Claude AI can review pull requests and ship fixes on its own now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-      "source": "The Verge",
-      "published": "2026-11-23T20:00:00+00:00",
-      "topic": "Models & research",
-      "summary": "Engineers have already been able to take advantage of Claude's code review capabilities thanks to the Code Review feature, which was announced\nin March\nand became generally available\nin October\n. What's new alongside Claude Ship are the PR Steward and Claude Approvals agents, which are launching in beta today."
-    },
-    {
-      "id": "ba7fe03235f718d9453a9800",
-      "title": "How Jensen Huang ended up as Nvidia CEO again",
-      "url": "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return",
-      "source": "The Verge",
-      "published": "2026-11-23T19:57:18+00:00",
-      "topic": "Hardware",
-      "summary": "The Jensen Huang era of Nvidia nearly came to an end this month. Huang, who three decades ago cofounded what's come to be considered one of the most important companies in AI, resigned from his role on November 12th over mounting scrutiny around his alleged affairs."
-    },
-    {
-      "id": "50419d3a895fb0e44a48b447",
-      "title": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
-      "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-      "source": "TechCrunch",
-      "published": "2026-11-23T19:14:46+00:00",
-      "topic": "Models & research",
-      "summary": "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is leveraging the wealth of user data that's already within its ecosystem"
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-22T20:42:22.252755+00:00",
+      "checked": "2026-12-23T03:08:05.141285+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-22T20:42:22.252755+00:00",
+      "checked": "2026-12-23T03:08:05.141285+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-22T20:42:22.252755+00:00",
+      "checked": "2026-12-23T03:08:05.141285+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-22T20:42:22.252755+00:00"
+  "updated": "2026-12-23T03:08:05.141285+00:00"
 }
