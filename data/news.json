@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "b5724d4598ae7e62fceabb15",
+      "title": "Friend’s AI pendant is now $999 per month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "source": "The Verge",
+      "published": "2026-12-23T14:03:21+00:00",
+      "topic": "Business",
+      "summary": "Who can put a price on friendship? | Image: Friend\nAI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered\n11,000 ads all over the NYC subway\nto market its AI companionship pendant - is setting a new bar for expensive devices."
+    },
+    {
+      "id": "7caa49f7c800087908541724",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "source": "The Verge",
+      "published": "2026-12-23T12:30:00+00:00",
+      "topic": "AI overview",
+      "summary": "This probably isn’t what Meta meant by facial blurring. Last month, I got a strange email from Meta."
+    },
+    {
+      "id": "3f473db9be9bde8c76b0678e",
+      "title": "This $99 phone has a vibe-codable OS",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "source": "The Verge",
+      "published": "2026-12-23T10:39:56+00:00",
+      "topic": "Products & tools",
+      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The\n$99 Violet Phone\nfrom Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS that runs on the seL4…"
+    },
+    {
       "id": "b3ec849ea60b66db5588fd65",
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
@@ -2672,51 +2699,24 @@
       "published": "2026-11-24T15:15:16+00:00",
       "topic": "Models & research",
       "summary": "As AI inference shifts from hyperscale training clouds—the huge centralized data centers where raw AI models ingest vast datasets and learn—to real-time, latency-sensitive applications, the need for on-premises or near-premises infrastructure grows. As a result, the gap between enterprise networks that are ready to support AI and those that are not is…"
-    },
-    {
-      "id": "a72cc3aa1f3d17c03694eaff",
-      "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-      "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-      "source": "TechCrunch",
-      "published": "2026-11-23T22:05:50+00:00",
-      "topic": "Products & tools",
-      "summary": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals."
-    },
-    {
-      "id": "eea6d4f773cb5b5a86399e45",
-      "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-      "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-      "source": "TechCrunch",
-      "published": "2026-11-23T22:02:05+00:00",
-      "topic": "Business",
-      "summary": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself."
-    },
-    {
-      "id": "b6aa410db677fb56592177cd",
-      "title": "AI data centers throw another wrench into chaotic UN climate talks",
-      "url": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
-      "source": "The Verge",
-      "published": "2026-11-23T21:09:37+00:00",
-      "topic": "Hardware",
-      "summary": "People protest outside the plenary ahead of the closing plenary session on the final day of the COP31 UNFCCC climate conference on November 20th in Antalya, Turkey. | Photo: Getty Images\nThe clean energy revolution hinges on electrifying the entire global economy just as power-hungry data centers are surging."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-23T03:08:05.141285+00:00",
+      "checked": "2026-12-23T14:40:51.794930+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-23T03:08:05.141285+00:00",
+      "checked": "2026-12-23T14:40:51.794930+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-23T03:08:05.141285+00:00",
+      "checked": "2026-12-23T14:40:51.794930+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-23T03:08:05.141285+00:00"
+  "updated": "2026-12-23T14:40:51.794930+00:00"
 }
