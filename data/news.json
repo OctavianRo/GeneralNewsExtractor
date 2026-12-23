@@ -1,6 +1,51 @@
 {
   "articles": [
     {
+      "id": "0b064ee74d93b6c6daa4537c",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch",
+      "published": "2026-12-23T18:51:10+00:00",
+      "topic": "Products & tools",
+      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+    },
+    {
+      "id": "77dd9fc472c299888e829459",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-23T17:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy."
+    },
+    {
+      "id": "97f29dd5695c59fe0b20fd0c",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch",
+      "published": "2026-12-23T16:43:29+00:00",
+      "topic": "Products & tools",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+    },
+    {
+      "id": "80a48f888933360da5d01272",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "source": "The Verge",
+      "published": "2026-12-23T16:07:21+00:00",
+      "topic": "Models & research",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to\na new\npair\nof reports\nfrom the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more than 40 percent…"
+    },
+    {
+      "id": "51a741208226a7658724b727",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "The Verge",
+      "published": "2026-12-23T15:13:22+00:00",
+      "topic": "Models & research",
+      "summary": "On Monday, Anthropic\nreleased\nClaude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them."
+    },
+    {
       "id": "b5724d4598ae7e62fceabb15",
       "title": "Friend’s AI pendant is now $999 per month",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
@@ -2654,69 +2699,24 @@
       "published": "2026-11-24T16:46:00+00:00",
       "topic": "Policy & safety",
       "summary": "The company said it will still accept songs that were made with AI assistance, but not fully generated."
-    },
-    {
-      "id": "9b7f0538ab9342259f2c86b6",
-      "title": "Jensen Huang deepfakes are the hot new AI slop",
-      "url": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
-      "source": "The Verge",
-      "published": "2026-11-24T16:30:00+00:00",
-      "topic": "Hardware",
-      "summary": "Jensen Huang is partying it up in Ibiza. In\na video\nwith nearly 6 million views on Instagram, the former CEO of Nvidia is dancing in a crowded club, champagne glass in hand, still wearing his signature black leather jacket."
-    },
-    {
-      "id": "b6f91c10121e3db79fbf2012",
-      "title": "Why a Crusoe investor is betting on solar and batteries to power future AI data centers",
-      "url": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers/",
-      "source": "TechCrunch",
-      "published": "2026-11-24T16:10:00+00:00",
-      "topic": "Hardware",
-      "summary": "Next-generation data centers will need tens of gigawatts of power every year. One of Crusoe's investors thinks solar and energy storage are the obvious choice."
-    },
-    {
-      "id": "1bfb90103b3c1d8e3d87c8f4",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "source": "The Verge",
-      "published": "2026-11-24T16:09:23+00:00",
-      "topic": "Products & tools",
-      "summary": "Adobe has spent the\npast few years filling Photoshop\nand other apps in its creative suite with a trove of AI-powered tools. The\nNovember update\ncited by the\nNYT\n's email adds several new AI features, including\nAdobe's new \"AI Assiste …"
-    },
-    {
-      "id": "22cc1bf342d89ca2fde4a961",
-      "title": "Pinterest will now let parents limit the AI-generated content their teens see",
-      "url": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
-      "source": "TechCrunch",
-      "published": "2026-11-24T16:02:37+00:00",
-      "topic": "Products & tools",
-      "summary": "While other social platforms have focused on restricting teens' access to AI chatbots, Pinterest is addressing the AI content filling their feeds."
-    },
-    {
-      "id": "89335320727d8b60994a248c",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-24T15:15:16+00:00",
-      "topic": "Models & research",
-      "summary": "As AI inference shifts from hyperscale training clouds—the huge centralized data centers where raw AI models ingest vast datasets and learn—to real-time, latency-sensitive applications, the need for on-premises or near-premises infrastructure grows. As a result, the gap between enterprise networks that are ready to support AI and those that are not is…"
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-23T14:40:51.794930+00:00",
+      "checked": "2026-12-23T20:28:08.491172+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-23T14:40:51.794930+00:00",
+      "checked": "2026-12-23T20:28:08.491172+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-23T14:40:51.794930+00:00",
+      "checked": "2026-12-23T20:28:08.491172+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-23T14:40:51.794930+00:00"
+  "updated": "2026-12-23T20:28:08.491172+00:00"
 }
