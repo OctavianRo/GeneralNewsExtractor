@@ -1,13 +1,22 @@
 {
   "articles": [
     {
+      "id": "e9de73f7f78de208187020d7",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "published": "2026-12-23T22:19:38+00:00",
+      "topic": "Policy & safety",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+    },
+    {
       "id": "0b064ee74d93b6c6daa4537c",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "source": "TechCrunch",
       "published": "2026-12-23T18:51:10+00:00",
       "topic": "Products & tools",
-      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
     },
     {
       "id": "77dd9fc472c299888e829459",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-24T17:00:00+00:00",
       "topic": "Products & tools",
       "summary": "The new integration gets rid of the need for users to toggle between Instagram and the Muse app when they want to interact with the AI agent."
-    },
-    {
-      "id": "022f717aafc7a3a3d2acfb3b",
-      "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
-      "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-      "source": "TechCrunch",
-      "published": "2026-11-24T16:46:00+00:00",
-      "topic": "Policy & safety",
-      "summary": "The company said it will still accept songs that were made with AI assistance, but not fully generated."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-23T20:28:08.491172+00:00",
+      "checked": "2026-12-24T03:01:30.561231+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-23T20:28:08.491172+00:00",
+      "checked": "2026-12-24T03:01:30.561231+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-23T20:28:08.491172+00:00",
+      "checked": "2026-12-24T03:01:30.561231+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-23T20:28:08.491172+00:00"
+  "updated": "2026-12-24T03:01:30.561231+00:00"
 }
