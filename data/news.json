@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "82d3a79dd2bc06d71683d872",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge",
+      "published": "2026-12-24T13:08:03+00:00",
+      "topic": "Policy & safety",
+      "summary": "An unredacted filing in the copyright lawsuit between\nEntrepreneur\nmagazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\""
+    },
+    {
+      "id": "70b6a6367853d148c51527de",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge",
+      "published": "2026-12-24T10:50:37+00:00",
+      "topic": "Models & research",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was\npreviously paused\nafter OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved…"
+    },
+    {
+      "id": "aacc14d8104b77ee54e63845",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-24T10:00:00+00:00",
+      "topic": "AI overview",
+      "summary": "The feeling that technology is racing ahead, going beyond the control of even its makers, is hardly a new one. In the 1920s, the American sociologist William Fielding Ogburn coined the term “cultural lag” to describe periods when, as he put it, “the material conditions change and the changes in the adaptive culture follow later.” Lots of damage can fill…"
+    },
+    {
       "id": "e9de73f7f78de208187020d7",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -17,6 +44,15 @@
       "published": "2026-12-23T18:51:10+00:00",
       "topic": "Products & tools",
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+    },
+    {
+      "id": "1cc0345fc45a9f5e190ffebd",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch",
+      "published": "2026-12-23T18:12:10+00:00",
+      "topic": "AI overview",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
     },
     {
       "id": "77dd9fc472c299888e829459",
@@ -2663,60 +2699,24 @@
       "published": "2026-11-24T18:30:42+00:00",
       "topic": "Business",
       "summary": "Anthropic’s post-IPO slump could put pressure on AI startup valuations."
-    },
-    {
-      "id": "ee49075fab924212ef402873",
-      "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-      "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-      "source": "The Verge",
-      "published": "2026-11-24T18:15:00+00:00",
-      "topic": "Business",
-      "summary": "Though\nDavid Fincher\n's fans had been eagerly anticipating\nThe Further Mis-Adventures of Cliff Booth\n, early screenings of the\nOnce Upon a Time in Hollywood\nsequel starring Brad Pitt have raised questions about whether generative AI was used in the film. People have claimed that the movie is chock-full of uncanny, inconsistent visuals that make it feel more…"
-    },
-    {
-      "id": "a15f266d5fa6e5a5fe678e8e",
-      "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-      "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
-      "source": "TechCrunch",
-      "published": "2026-11-24T18:02:59+00:00",
-      "topic": "Products & tools",
-      "summary": "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hacking tools rely on exploiting simple security flaws."
-    },
-    {
-      "id": "09e62d6e11167de49a84f0ef",
-      "title": "Tidal will start banning AI-generated music next month",
-      "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-      "source": "The Verge",
-      "published": "2026-11-24T17:17:09+00:00",
-      "topic": "Policy & safety",
-      "summary": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day,\naccording to Tidal music lead Robert Andersen\n."
-    },
-    {
-      "id": "08a6094b9f24b3f9375f2a62",
-      "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-      "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-      "source": "TechCrunch",
-      "published": "2026-11-24T17:00:00+00:00",
-      "topic": "Products & tools",
-      "summary": "The new integration gets rid of the need for users to toggle between Instagram and the Muse app when they want to interact with the AI agent."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-24T03:01:30.561231+00:00",
+      "checked": "2026-12-24T14:41:03.734267+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-24T03:01:30.561231+00:00",
+      "checked": "2026-12-24T14:41:03.734267+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-24T03:01:30.561231+00:00",
+      "checked": "2026-12-24T14:41:03.734267+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-24T03:01:30.561231+00:00"
+  "updated": "2026-12-24T14:41:03.734267+00:00"
 }
