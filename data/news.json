@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "3a72219d3dbc15acd3c950e2",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge",
+      "published": "2026-12-24T18:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "When the R1 was released in 2024 it underwhelmed -\nThe Verge\ngave it\n3/10 in our review\n, calling it \"underpowered and undercooked.\" OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit's ambitions."
+    },
+    {
+      "id": "7d4a715e87ef99d0d05d8d67",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch",
+      "published": "2026-12-24T16:01:28+00:00",
+      "topic": "AI overview",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+    },
+    {
+      "id": "ffc4db7543a2a95299df3efb",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch",
+      "published": "2026-12-24T15:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+    },
+    {
       "id": "82d3a79dd2bc06d71683d872",
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
@@ -2672,51 +2699,24 @@
       "published": "2026-11-24T21:33:29+00:00",
       "topic": "Products & tools",
       "summary": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems."
-    },
-    {
-      "id": "a18f6caa7fc18d5b78fd6852",
-      "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-      "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-      "source": "TechCrunch",
-      "published": "2026-11-24T21:32:38+00:00",
-      "topic": "Products & tools",
-      "summary": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent."
-    },
-    {
-      "id": "9fd8a5bde39c37e2783d0108",
-      "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-      "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-      "source": "TechCrunch",
-      "published": "2026-11-24T21:19:52+00:00",
-      "topic": "Business",
-      "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data."
-    },
-    {
-      "id": "b68502d162ee9e06f7de3106",
-      "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-      "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-      "source": "TechCrunch",
-      "published": "2026-11-24T18:30:42+00:00",
-      "topic": "Business",
-      "summary": "Anthropic’s post-IPO slump could put pressure on AI startup valuations."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-24T14:41:03.734267+00:00",
+      "checked": "2026-12-24T20:29:08.952874+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-24T14:41:03.734267+00:00",
+      "checked": "2026-12-24T20:29:08.952874+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-24T14:41:03.734267+00:00",
+      "checked": "2026-12-24T20:29:08.952874+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-24T14:41:03.734267+00:00"
+  "updated": "2026-12-24T20:29:08.952874+00:00"
 }
