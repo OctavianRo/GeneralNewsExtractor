@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "7e12c791861cb19e1b334abe",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "published": "2026-12-24T22:32:42+00:00",
+      "topic": "Products & tools",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+    },
+    {
       "id": "3a72219d3dbc15acd3c950e2",
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-25T10:00:00+00:00",
       "topic": "Policy & safety",
       "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer."
-    },
-    {
-      "id": "ddf5f5e1e3a03a64600eccd2",
-      "title": "Even the best AI agents struggle with everyday life",
-      "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-      "source": "TechCrunch",
-      "published": "2026-11-24T21:33:29+00:00",
-      "topic": "Products & tools",
-      "summary": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-24T20:29:08.952874+00:00",
+      "checked": "2026-12-25T02:54:39.489487+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-24T20:29:08.952874+00:00",
+      "checked": "2026-12-25T02:54:39.489487+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-24T20:29:08.952874+00:00",
+      "checked": "2026-12-25T02:54:39.489487+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-24T20:29:08.952874+00:00"
+  "updated": "2026-12-25T02:54:39.489487+00:00"
 }
