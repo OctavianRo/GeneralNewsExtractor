@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "fb66b7d2b18afd17183652ca",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "published": "2026-12-25T23:25:29+00:00",
+      "topic": "Policy & safety",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+    },
+    {
       "id": "7e12c791861cb19e1b334abe",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-25T13:00:00+00:00",
       "topic": "Products & tools",
       "summary": "The emergence of powerful vibe-coding agents and tools like\nReverse Engineer Anything\nhas\ncaused chaos in the music gear world\n, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others have embraced the modding community."
-    },
-    {
-      "id": "aa2815536f14a5a8498bff2d",
-      "title": "AI is straining America’s open records systems",
-      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-25T10:00:00+00:00",
-      "topic": "Policy & safety",
-      "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-25T23:20:15.433786+00:00",
+      "checked": "2026-12-26T09:29:33.048194+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-25T23:20:15.433786+00:00",
+      "checked": "2026-12-26T09:29:33.048194+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-25T23:20:15.433786+00:00",
+      "checked": "2026-12-26T09:29:33.048194+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-25T23:20:15.433786+00:00"
+  "updated": "2026-12-26T09:29:33.048194+00:00"
 }
