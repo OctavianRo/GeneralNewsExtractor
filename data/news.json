@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "5677e413727ce4aacd08270a",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "published": "2026-12-27T19:32:22+00:00",
+      "topic": "Models & research",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+    },
+    {
+      "id": "feac6f0f4d6c1a5298abe3f4",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch",
+      "published": "2026-12-27T17:00:00+00:00",
+      "topic": "Policy & safety",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+    },
+    {
       "id": "0f9f14b037ed8a615b887e90",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -2681,42 +2699,24 @@
       "published": "2026-11-25T16:00:59+00:00",
       "topic": "AI overview",
       "summary": "Nothing\nis showing off a much more detailed look\nat its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations."
-    },
-    {
-      "id": "ef02d096cf97eadcf115b879",
-      "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-      "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-      "source": "TechCrunch",
-      "published": "2026-11-25T15:41:43+00:00",
-      "topic": "Hardware",
-      "summary": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter more than a pitch deck."
-    },
-    {
-      "id": "8309588c20e1138eb4c3bfaf",
-      "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-      "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-      "source": "The Verge",
-      "published": "2026-11-25T14:12:33+00:00",
-      "topic": "Business",
-      "summary": "As reported by\nFortune\n, Amazon is concerned that it could lose advertising revenue by allowing Muse on its site, since it depends on actual humans seeing ads across its online marketplace. It's also reportedly worried about the quality of the product search results that Muse will present to users, as well as whether the AI age …"
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-27T17:17:02.410356+00:00",
+      "checked": "2026-12-27T22:47:30.594513+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-27T17:17:02.410356+00:00",
+      "checked": "2026-12-27T22:47:30.594513+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-27T17:17:02.410356+00:00",
+      "checked": "2026-12-27T22:47:30.594513+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-27T17:17:02.410356+00:00"
+  "updated": "2026-12-27T22:47:30.594513+00:00"
 }
