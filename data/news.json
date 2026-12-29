@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "410813efb31a7a331ce8237f",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge",
+      "published": "2026-12-29T13:57:14+00:00",
+      "topic": "Models & research",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including\nVerge\neditor Tom Warren) as of December 26th,\nSony's updated privacy policy\nallows it to use…"
+    },
+    {
+      "id": "b693adb911cd1e4fee1bf142",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge",
+      "published": "2026-12-29T13:00:00+00:00",
+      "topic": "Models & research",
+      "summary": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge\nClaude's version of Google Docs makes perfect sense."
+    },
+    {
+      "id": "4ba18e54e15e3f2b188d6729",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge",
+      "published": "2026-12-29T13:00:00+00:00",
+      "topic": "Policy & safety",
+      "summary": "The election was dominated by messaging about accountability and affordability, some of which was\nconnected to fears\nabout AI data centers raising energy rates and tech billionaires exerting undue influence over policymaking. Those narratives shot Democrats into the majority in both chambers of Congress with fairly wide margins, giving them a real shot at…"
+    },
+    {
+      "id": "5f7be6b405c87c77a556d0be",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge",
+      "published": "2026-12-29T11:11:29+00:00",
+      "topic": "Models & research",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described\nthe inspection feature as \"spyware.\"\nThe undisclosed\n\"Umber Finch\" module\nwas uncovered by Chinese developer\nWildVariable\n, who found that it performed 153 native system queries about…"
+    },
+    {
       "id": "107c36ddee9dc6cb57204274",
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
@@ -2663,60 +2699,24 @@
       "published": "2026-11-28T14:00:00+00:00",
       "topic": "Models & research",
       "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
-    },
-    {
-      "id": "1d140bb3b26b0663e87bbf53",
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "source": "The Verge",
-      "published": "2026-11-27T14:00:00+00:00",
-      "topic": "Products & tools",
-      "summary": "Widgets, your way. | Photo: Allison Johnson / The Verge\nAside from\ndealing with my calendar\n, there's one thing I want AI to do: tell me if I'm about to miss the bus."
-    },
-    {
-      "id": "979e22972f743c1451fecf67",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "source": "TechCrunch",
-      "published": "2026-11-26T20:03:54+00:00",
-      "topic": "Hardware",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia as the U.S. tightens its push to keep AI chips out of China."
-    },
-    {
-      "id": "b81da0547893b26212f11b72",
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "source": "TechCrunch",
-      "published": "2026-11-26T16:00:00+00:00",
-      "topic": "AI overview",
-      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
-    },
-    {
-      "id": "e51b021662e92d608165a6d2",
-      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "source": "The Verge",
-      "published": "2026-11-26T09:54:40+00:00",
-      "topic": "AI overview",
-      "summary": "A coalition of\n42 state attorneys general\nis\ntrying to prevent\nCharacter.AI from\nselling off user data\nas it navigates Chapter 11 bankruptcy proceedings. In a\ndeluge\nof\nnearly\nidentical\npress\nreleases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-29T04:34:22.634807+00:00",
+      "checked": "2026-12-29T15:38:45.120222+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-29T04:34:22.634807+00:00",
+      "checked": "2026-12-29T15:38:45.120222+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-29T04:34:22.634807+00:00",
+      "checked": "2026-12-29T15:38:45.120222+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-29T04:34:22.634807+00:00"
+  "updated": "2026-12-29T15:38:45.120222+00:00"
 }
