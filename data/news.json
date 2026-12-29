@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "107c36ddee9dc6cb57204274",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "published": "2026-12-28T22:30:28+00:00",
+      "topic": "AI overview",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+    },
+    {
+      "id": "018aafb49a16e42e3851c205",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "published": "2026-12-28T21:27:00+00:00",
+      "topic": "Models & research",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+    },
+    {
       "id": "54e26f838491972df5411dfa",
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
       "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
@@ -44,15 +62,6 @@
       "published": "2026-12-28T12:00:00+00:00",
       "topic": "Policy & safety",
       "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development of a technology that even…"
-    },
-    {
-      "id": "018aafb49a16e42e3851c205",
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch",
-      "published": "2026-12-28T08:55:00+00:00",
-      "topic": "Models & research",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
     },
     {
       "id": "5677e413727ce4aacd08270a",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-26T09:54:40+00:00",
       "topic": "AI overview",
       "summary": "A coalition of\n42 state attorneys general\nis\ntrying to prevent\nCharacter.AI from\nselling off user data\nas it navigates Chapter 11 bankruptcy proceedings. In a\ndeluge\nof\nnearly\nidentical\npress\nreleases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S."
-    },
-    {
-      "id": "c91a30b4e6522b01bf534e47",
-      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-      "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-      "source": "The Verge",
-      "published": "2026-11-25T21:51:26+00:00",
-      "topic": "AI overview",
-      "summary": "Last year,\nGoogle filed a patent\nfor a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come to…"
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-28T21:24:12.857476+00:00",
+      "checked": "2026-12-29T04:34:22.634807+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-28T21:24:12.857476+00:00",
+      "checked": "2026-12-29T04:34:22.634807+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-28T21:24:12.857476+00:00",
+      "checked": "2026-12-29T04:34:22.634807+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-28T21:24:12.857476+00:00"
+  "updated": "2026-12-29T04:34:22.634807+00:00"
 }
