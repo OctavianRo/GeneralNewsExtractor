@@ -1,6 +1,51 @@
 {
   "articles": [
     {
+      "id": "abdceff32b3e1f275acb1a64",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch",
+      "published": "2026-12-30T15:27:00+00:00",
+      "topic": "Models & research",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+    },
+    {
+      "id": "8fc32d8966601f43d36d5409",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge",
+      "published": "2026-12-30T14:28:47+00:00",
+      "topic": "Models & research",
+      "summary": "The FBI is reportedly investigating the\ncyberattack against Google\nthat enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the\nFinancial Times\nreports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon…"
+    },
+    {
+      "id": "d59403fd4f355a26146a132c",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge",
+      "published": "2026-12-30T13:00:00+00:00",
+      "topic": "Hardware",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia."
+    },
+    {
+      "id": "0663f045dc6f9026c94bc8be",
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge",
+      "published": "2026-12-30T12:00:00+00:00",
+      "topic": "Models & research",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them."
+    },
+    {
+      "id": "883136570bdb24c819a54f48",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge",
+      "published": "2026-12-30T11:00:48+00:00",
+      "topic": "Products & tools",
+      "summary": "After making its debut on the\nPixel 10 last year\n, Google is now scrapping the\nCamera Coach feature\nthat's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027."
+    },
+    {
       "id": "6786eb116754e9ca52901609",
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
@@ -2654,69 +2699,24 @@
       "published": "2026-11-30T15:59:45+00:00",
       "topic": "Models & research",
       "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
-    },
-    {
-      "id": "8c4623b15ddfa23aa2699b83",
-      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "source": "TechCrunch",
-      "published": "2026-11-30T15:45:19+00:00",
-      "topic": "Hardware",
-      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer."
-    },
-    {
-      "id": "fa8f94516a7e5965c471a6c4",
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "source": "TechCrunch",
-      "published": "2026-11-30T15:05:53+00:00",
-      "topic": "Policy & safety",
-      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets."
-    },
-    {
-      "id": "5b43472e4ef28bd1dec53186",
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "source": "TechCrunch",
-      "published": "2026-11-30T14:23:06+00:00",
-      "topic": "Business",
-      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts."
-    },
-    {
-      "id": "6855631a00d3def1ffe722a5",
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "source": "TechCrunch",
-      "published": "2026-11-30T13:47:50+00:00",
-      "topic": "Products & tools",
-      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools."
-    },
-    {
-      "id": "c97f1e77f5d35fce033c1c88",
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-30T13:00:00+00:00",
-      "topic": "AI overview",
-      "summary": "Follow a robot through Greater Zurich, and its journey begins in a lab. For example, at the University of Zurich, Davide Scaramuzza’s Robotics and Perception Group\nbuilt Swift, an AI drone that beat world-champion human pilots\n."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-30T10:23:17.257478+00:00",
+      "checked": "2026-12-30T22:49:03.716387+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-30T10:23:17.257478+00:00",
+      "checked": "2026-12-30T22:49:03.716387+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-30T10:23:17.257478+00:00",
+      "checked": "2026-12-30T22:49:03.716387+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-30T10:23:17.257478+00:00"
+  "updated": "2026-12-30T22:49:03.716387+00:00"
 }
