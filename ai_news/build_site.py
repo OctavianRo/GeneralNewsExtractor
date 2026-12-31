@@ -77,9 +77,10 @@ def main():
         illustrated = [a for a in snapshot['articles'] if has_artwork(a['id'], manifest, STATIC / 'artwork')]
         pending = len(snapshot['articles']) - len(illustrated)
         print(f'{pending} stories awaiting artwork; held back until illustrated')
-        if not illustrated:
-            raise RuntimeError('No illustrated stories ready; existing site preserved')
-        publication = dict(snapshot, articles=illustrated)
+        # Artwork is optional (e.g. no OPENAI_API_KEY secret): if nothing is
+        # illustrated yet, publish the stories without illustrations rather
+        # than failing every scheduled run.
+        publication = dict(snapshot, articles=illustrated or snapshot['articles'])
     build(publication, args.output)
     print(f'Built {len(publication["articles"])} stories in {args.output}')
 
