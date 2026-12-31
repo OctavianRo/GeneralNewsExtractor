@@ -13,10 +13,10 @@ ARTICLE = {'id': 'a' * 24, 'title': 'AI agents learn new tasks', 'summary': 'Res
 
 
 class ArtworkTests(unittest.TestCase):
-    def test_missing_key_blocks_generation(self):
+    def test_missing_key_skips_generation(self):
         with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {}, clear=True), patch.object(artwork, 'generate') as generate:
-            with self.assertRaisesRegex(RuntimeError, 'OPENAI_API_KEY'):
-                artwork.ensure_artwork([ARTICLE], tmp)
+            manifest = artwork.ensure_artwork([ARTICLE], tmp)
+            self.assertEqual(manifest, {})
             generate.assert_not_called()
 
     def test_image_is_cached_and_not_charged_again(self):
