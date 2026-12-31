@@ -69,7 +69,10 @@ def ensure_artwork(articles, folder, max_images=12):
         return manifest
     key = os.environ.get('OPENAI_API_KEY', '').strip()
     if not key:
-        raise RuntimeError('Add the OPENAI_API_KEY GitHub Actions secret to enable automatic illustrations. Publication stopped; existing site preserved.')
+        # Artwork is optional: publish stories that already have illustrations
+        # instead of failing the whole scheduled run when no secret is set.
+        print('OPENAI_API_KEY not set; skipping new illustrations and publishing existing artwork only.', flush=True)
+        return manifest
     model = os.environ.get('AI_IMAGE_MODEL') or MODEL
     prompts_path = folder / 'prompts.json'
     prompts = json.loads(prompts_path.read_text()) if prompts_path.exists() else []
