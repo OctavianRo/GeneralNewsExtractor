@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "f1ae40b8f953705dd003e95f",
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge",
+      "published": "2026-12-31T12:00:00+00:00",
+      "topic": "Business",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume\ntriple the amount of electricity\nannually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project."
+    },
+    {
       "id": "abdceff32b3e1f275acb1a64",
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-30T16:40:30+00:00",
       "topic": "Models & research",
       "summary": "MIT Technology Review\nExplains:\nLet our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here\n."
-    },
-    {
-      "id": "03f5a2031dd52d2c1d875378",
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "source": "TechCrunch",
-      "published": "2026-11-30T15:59:45+00:00",
-      "topic": "Models & research",
-      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-31T10:18:24.935947+00:00",
+      "checked": "2026-12-31T18:27:45.527743+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-31T10:18:24.935947+00:00",
+      "checked": "2026-12-31T18:27:45.527743+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-31T10:18:24.935947+00:00",
+      "checked": "2026-12-31T18:27:45.527743+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-31T10:18:24.935947+00:00"
+  "updated": "2026-12-31T18:27:45.527743+00:00"
 }
