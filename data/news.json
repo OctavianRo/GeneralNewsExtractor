@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "84992e71ae9fb1443ab54672",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "published": "2027-01-01T16:56:47+00:00",
+      "topic": "Products & tools",
+      "summary": "The admission comes just days after Anthropic\nremoved a \"Umber Finch\" module\nfrom the Claude desktop app that gathered information about users' devices in the background. As reported by\nAxios\n, Anthropic recently removed a tool called \"Glistening …"
+    },
+    {
+      "id": "739a2bee42024203329b9ec6",
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "published": "2027-01-01T13:00:00+00:00",
+      "topic": "Models & research",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI chatbots can interact…"
+    },
+    {
       "id": "3e567ddae446f2b870d4f2e7",
       "title": "AI is coming up with math that even experts find strange",
       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
@@ -2681,42 +2699,24 @@
       "published": "2026-11-30T19:14:07+00:00",
       "topic": "Products & tools",
       "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit\nfiled in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and…"
-    },
-    {
-      "id": "b9f0248a9b5b3b26acdeb981",
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-30T18:19:07+00:00",
-      "topic": "Models & research",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\nsign up here\n."
-    },
-    {
-      "id": "b991b765853a170dcca2c431",
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "source": "TechCrunch",
-      "published": "2026-11-30T17:00:00+00:00",
-      "topic": "AI overview",
-      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2027-01-01T10:45:46.670634+00:00",
+      "checked": "2027-01-01T18:45:24.916176+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2027-01-01T10:45:46.670634+00:00",
+      "checked": "2027-01-01T18:45:24.916176+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2027-01-01T10:45:46.670634+00:00",
+      "checked": "2027-01-01T18:45:24.916176+00:00",
       "error": null
     }
   ],
-  "updated": "2027-01-01T10:45:46.670634+00:00"
+  "updated": "2027-01-01T18:45:24.916176+00:00"
 }
