@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "866a936d2cbc04786895d1e0",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "published": "2027-01-01T21:08:31+00:00",
+      "topic": "Business",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said."
+    },
+    {
       "id": "84992e71ae9fb1443ab54672",
       "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-30T20:09:28+00:00",
       "topic": "Models & research",
       "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
-    },
-    {
-      "id": "a16376fdc2dab780459a2168",
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "source": "The Verge",
-      "published": "2026-11-30T19:14:07+00:00",
-      "topic": "Products & tools",
-      "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit\nfiled in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and…"
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2027-01-01T18:45:24.916176+00:00",
+      "checked": "2027-01-02T00:29:49.891466+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2027-01-01T18:45:24.916176+00:00",
+      "checked": "2027-01-02T00:29:49.891466+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2027-01-01T18:45:24.916176+00:00",
+      "checked": "2027-01-02T00:29:49.891466+00:00",
       "error": null
     }
   ],
-  "updated": "2027-01-01T18:45:24.916176+00:00"
+  "updated": "2027-01-02T00:29:49.891466+00:00"
 }
